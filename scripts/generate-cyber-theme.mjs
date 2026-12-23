@@ -170,10 +170,10 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
       <g transform="translate(56 166)">
         <rect width="660" height="44" rx="10" fill="url(#hero-pill-grad)" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <path d="M16 43H644" stroke="#C77B9B" stroke-opacity=".4" stroke-width="1.2"/>
-        <text class="sans" x="22" y="28" font-size="18" font-weight="600" fill="#F8F0F3">${escXml(identity.headline)}</text>
+        <text class="sans" x="22" y="28" font-size="20" font-weight="600" fill="#F8F0F3">${escXml(identity.headline)}</text>
       </g>
 
-      <text class="sans" x="56" y="252" font-size="15" font-weight="550" fill="#E5B5C7">${escXml(identity.specializations)}</text>
+      <text class="sans" x="56" y="252" font-size="18" font-weight="550" fill="#E5B5C7">${escXml(identity.specializations)}</text>
 
       <!-- Horizontal Divider -->
       <line x1="56" y1="288" x2="720" y2="288" stroke="#C77B9B" stroke-opacity=".25"/>
@@ -184,12 +184,12 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">AI ORCHESTRATION</text>
       </g>
       <g transform="translate(278 342)">
-        <text class="serif" font-size="31" font-weight="300" fill="#F8F0F3">Angular · Java</text>
-        <text class="sans" y="24" font-size="12" font-weight="600" fill="#C77B9B">FULL-STACK SYSTEMS</text>
+        <text class="serif" font-size="31" font-weight="300" fill="#F8F0F3">System Design</text>
+        <text class="sans" y="24" font-size="12" font-weight="600" fill="#C77B9B">HARNESS &amp; EVALS</text>
       </g>
-      <g transform="translate(518 342)">
-        <text class="serif" font-size="28" font-weight="300" fill="#F8F0F3">FastAPI · AWS</text>
-        <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">APIS &amp; POSTGRESQL</text>
+      <g transform="translate(524 342)">
+        <text class="serif" font-size="28" font-weight="300" fill="#F8F0F3">Kundli Studio</text>
+        <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">LIVE AI APP</text>
       </g>
     </g>
 
@@ -259,10 +259,10 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
   <text class="mono" x="28" y="54" font-size="16" fill="#E5B5C7">~/ashutosh</text>
   <text class="sans" x="27" y="118" font-size="42" font-weight="760" fill="#F8F0F3">${escXml(identity.givenName)}</text>
   <text class="sans" x="27" y="163" font-size="39" font-weight="760" fill="#F8F0F3">${escXml(identity.familyName)}</text>
-  <text class="sans" x="28" y="214" font-size="15.5" font-weight="650" fill="#E5B5C7">${escXml(identity.headline)}</text>
+  <text class="sans" x="28" y="214" font-size="19" font-weight="650" fill="#E5B5C7">${escXml(identity.headline)}</text>
   <path d="M28 241H320M28 304H512" fill="none" stroke="#54253A"/>
-  <text class="sans" x="28" y="275" font-size="17" fill="#E5B5C7">LangGraph · Angular · Java</text>
-  <text class="sans" x="270" y="332" font-size="11.5" text-anchor="middle" fill="#E5B5C7">${escXml(identity.specializations)}</text>
+  <text class="sans" x="28" y="275" font-size="16.5" fill="#E5B5C7">LangGraph · Harness Eng · MCP</text>
+  <text class="sans" x="270" y="332" font-size="13.5" text-anchor="middle" fill="#E5B5C7">${escXml(identity.specializations)}</text>
 </svg>
 `;
 
@@ -326,11 +326,11 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
 
       <!-- 02 focus.txt -->
       <g clip-path="url(#t-c2)"><text x="72" y="178" fill="#C77B9B">$</text><text x="94" y="178" fill="#F8F0F3">cat focus.txt</text></g>
-      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">AI Orchestration · AI System Design · Full-Stack</text></g>
+      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">AI Engineering · AI Orchestration · System Design</text></g>
 
       <!-- 03 platform.txt -->
-      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat stack.txt</text></g>
-      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · FastAPI · PostgreSQL · AWS</text></g>
+      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat foundation.txt</text></g>
+      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · gRPC · PostgreSQL · FastAPI · AWS</text></g>
 
       <!-- 04 shipped -->
       <g clip-path="url(#t-c6)"><text x="72" y="278" fill="#C77B9B">$</text><text x="94" y="278" fill="#F8F0F3">ls ./labs</text></g>
@@ -348,13 +348,13 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
 
     <!-- Right Column: Architecture Capability Cards -->
     <g class="t-card" style="animation-delay:0.36s">
-      <!-- Card 1: Full-Stack Architecture -->
+      <!-- Card 1: Full-Stack Foundation -->
       <g transform="translate(830 40)">
         <rect width="330" height="96" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="78" stroke="#C77B9B" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Full-Stack Architecture</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · PostgreSQL</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Micro-frontends, signals &amp; enterprise APIs</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Engineering Foundation</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · gRPC · PG</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">FastAPI, Python, Node.js &amp; AWS</text>
       </g>
 
       <!-- Card 2: AI Engineering -->
@@ -527,7 +527,7 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">LangGraph · LangChain · MCP contracts</text>
       </g>
 
-      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">FastAPI · Java · Angular · PostgreSQL · AWS · LangGraph · LangChain · MCP</text>
+      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">LangGraph · LangChain · Prompt Engineering · gRPC · FastAPI · Java · Angular · PostgreSQL · AWS</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Corner Trace -->
@@ -593,7 +593,7 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <circle cx="16" cy="16" r="4.5" fill="#E5B5C7" filter="url(#cyber-glow)">
           <animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/>
         </circle>
-        <text class="mono" x="32" y="20.5" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">AI SYSTEMS &amp; FULL-STACK</text>
+        <text class="mono" x="32" y="20.5" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">AI ENGINEERING &amp; SYSTEM DESIGN</text>
       </g>
 
       <!-- Headline -->
@@ -610,8 +610,8 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <g transform="translate(20 18)">
           <circle cx="10" cy="10" r="10" fill="#27101C" stroke="#E5B5C7" stroke-width="1.2"/>
           <text class="mono" x="10" y="14" font-size="10.5" font-weight="700" text-anchor="middle" fill="#E5B5C7">01</text>
-          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">Full-Stack Angular, Java &amp; PostgreSQL</text>
-          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">Frontend architecture (Signals, RxJS, NgRx) paired with Java, FastAPI &amp; PostgreSQL APIs.</text>
+          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">Foundation: Angular, Java, gRPC &amp; PostgreSQL</text>
+          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">9+ years building APIs and UI systems with FastAPI, Python, Node.js, RxJS &amp; AWS.</text>
         </g>
       </g>
 
@@ -648,8 +648,8 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <!-- Metric 2 -->
         <g transform="translate(191 0)">
           <rect width="180" height="54" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
-          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#C77B9B">FULL-STACK</text>
-          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">Angular · Java</text>
+          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#C77B9B">FOUNDATION</text>
+          <text class="sans" x="16" y="42" font-size="12.5" font-weight="700" fill="#F8F0F3">Angular · Java · gRPC</text>
         </g>
         <!-- Metric 3 -->
         <g transform="translate(382 0)">
@@ -1132,8 +1132,8 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
     return `      <g transform="translate(${x} 150)">
         <rect width="${researchCardWidth}" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <line x1="16" y1="20" x2="16" y2="100" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="15" font-weight="600" fill="#F8F0F3">${escXml(resource.title)}</text>
-        <text class="sans" x="32" y="62" font-size="12.5" fill="#B6A3AC">${escXml(resource.description)}</text>
+        <text class="sans" x="32" y="38" font-size="${resources.length >= 4 ? '13.5' : '15'}" font-weight="600" fill="#F8F0F3">${escXml(resource.title)}</text>
+        <text class="sans" x="32" y="62" font-size="${resources.length >= 4 ? '11' : '12.5'}" fill="#B6A3AC">${escXml(resource.description)}</text>
         <text class="mono" x="32" y="92" font-size="11" font-weight="600" fill="#E5B5C7">${escXml(resource.action)} →</text>
       </g>`;
   }).join('\n');
@@ -1258,12 +1258,12 @@ ${researchCards}
         <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">TypeScript, RxJS &amp; NgRx systems</text>
       </g>
 
-      <!-- Card 3: Java & FastAPI -->
+      <!-- Card 3: Java, gRPC & FastAPI -->
       <g transform="translate(604 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="24" font-weight="300" fill="#F8F0F3">Java &amp; FastAPI</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Backend &amp; AI APIs</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Scalable services &amp; tool contracts</text>
+        <text class="serif" x="22" y="48" font-size="23" font-weight="300" fill="#F8F0F3">Java · gRPC · APIs</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">FastAPI · Python · Node.js</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Backend foundation &amp; AI APIs</text>
       </g>
 
       <!-- Card 4: Data & Cloud -->
@@ -1277,7 +1277,7 @@ ${researchCards}
 
     <!-- Clean, Quiet Supporting Line -->
     <g class="tech-in" style="animation-delay: 0.4s;">
-      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> AI Tool Creation · MCP · Micro-frontends · Node.js · Docker · CI/CD · Testing</text>
+      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> Prompt Engineering · AI Tool Creation · MCP · Docker · CI/CD · Automated Testing</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Radiant Corner Trace -->

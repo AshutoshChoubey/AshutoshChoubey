@@ -146,12 +146,12 @@
         <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">TypeScript, RxJS &amp; NgRx systems</text>
       </g>
 
-      <!-- Card 3: Java & FastAPI -->
+      <!-- Card 3: Java, gRPC & FastAPI -->
       <g transform="translate(604 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="24" font-weight="300" fill="#F8F0F3">Java &amp; FastAPI</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Backend &amp; AI APIs</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Scalable services &amp; tool contracts</text>
+        <text class="serif" x="22" y="48" font-size="23" font-weight="300" fill="#F8F0F3">Java · gRPC · APIs</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">FastAPI · Python · Node.js</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Backend foundation &amp; AI APIs</text>
       </g>
 
       <!-- Card 4: Data & Cloud -->
@@ -165,7 +165,7 @@
 
     <!-- Clean, Quiet Supporting Line -->
     <g class="tech-in" style="animation-delay: 0.4s;">
-      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> AI Tool Creation · MCP · Micro-frontends · Node.js · Docker · CI/CD · Testing</text>
+      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> Prompt Engineering · AI Tool Creation · MCP · Docker · CI/CD · Automated Testing</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Radiant Corner Trace -->

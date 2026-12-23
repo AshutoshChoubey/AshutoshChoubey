@@ -3,62 +3,62 @@
     "name": "Ashutosh Kumar Choubey",
     "givenName": "Ashutosh",
     "familyName": "Kumar Choubey",
-    "headline": "AI Engineer · Full-Stack Software Engineer",
-    "specializations": "AI Orchestration · AI System Design · Frontend Architecture · Angular · Java"
+    "headline": "AI Engineering & System Design",
+    "specializations": "AI Orchestration · Agentic Systems · Frontend Foundation"
   },
   "classifications": {
-    "established": "Full-stack software engineering and frontend architecture across Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS; enterprise UI systems, RxJS, NgRx, and automated testing.",
-    "building": "AI orchestration tools, LangGraph and LangChain agent workflows, harness engineering systems, and public engineering references in Angular and TypeScript.",
-    "exploring": "AI system design, multi-agent orchestration, harness engineering, AI tool creation, MCP integrations, evaluation pipelines, and reliable human-in-the-loop workflows."
+    "established": "9+ years of full-stack engineering foundation across Angular, TypeScript, Java, gRPC, PostgreSQL, FastAPI, Python, Node.js, and AWS — enabling scalable, production-grade AI systems.",
+    "building": "Kundli Studio (kundli.worldgyan.com, private repo) — a live LangGraph and AI orchestration platform alongside multi-agent workflows, harness engineering tools, and AI tool creation.",
+    "exploring": "Transitioning deeply into dedicated AI Engineering & System Design: multi-agent orchestration, harness engineering, prompt engineering, MCP integrations, evaluation pipelines, and reliable human-in-the-loop workflows."
   },
   "capabilities": [
     {
-      "title": "AI & Orchestration",
-      "detail": "LangGraph · LangChain · harnesses"
-    },
-    {
-      "title": "Full-Stack Engineering",
-      "detail": "Angular · Java · FastAPI · PostgreSQL"
+      "title": "AI Engineering",
+      "detail": "LangGraph · LangChain · agents"
     },
     {
       "title": "AI System Design",
-      "detail": "Agents · tool creation · evals"
+      "detail": "Orchestration · harnesses · evals"
     },
     {
-      "title": "Frontend Architecture",
-      "detail": "Design systems · scale · AWS"
+      "title": "Prompt & Tool Design",
+      "detail": "MCP · AI tool creation · RAG"
+    },
+    {
+      "title": "Engineering Foundation",
+      "detail": "Angular · Java · gRPC · AWS"
     }
   ],
   "technology": {
     "primary": [
+      "LangGraph",
       "Angular",
       "TypeScript",
       "Java",
-      "FastAPI",
-      "PostgreSQL"
+      "gRPC"
     ],
-    "web": "RxJS · NgRx · HTML5 · CSS3 / SCSS · Micro-frontends",
+    "web": "FastAPI · Python · Node.js · PostgreSQL · RxJS · NgRx",
     "supporting": [
-      "LangGraph / LangChain",
-      "AWS & Databases",
-      "Docker / CI/CD"
+      "LangChain / MCP",
+      "Prompt Engineering",
+      "AWS & Databases"
     ],
-    "quality": "Harness Engineering · AI Tool Creation · Automated Testing · Security"
+    "quality": "Harness Engineering · AI Tool Creation · Docker / CI/CD · Automated Testing"
   },
   "technologyFocus": [
-    { "name": "Agentic AI", "weight": 22, "role": "AI Engineer" },
-    { "name": "Angular", "weight": 20, "role": "Frontend" },
-    { "name": "TypeScript", "weight": 18, "role": "Full-Stack" },
-    { "name": "Java", "weight": 14, "role": "Backend" },
-    { "name": "FastAPI", "weight": 10, "role": "AI APIs" },
-    { "name": "PostgreSQL", "weight": 8, "role": "Database" },
-    { "name": "AWS", "weight": 8, "role": "Cloud" }
+    { "name": "AI Engineering", "weight": 26, "role": "Focus" },
+    { "name": "System Design", "weight": 18, "role": "Focus" },
+    { "name": "LangGraph", "weight": 14, "role": "AI Stack" },
+    { "name": "Angular", "weight": 14, "role": "Foundation" },
+    { "name": "Java & gRPC", "weight": 12, "role": "Foundation" },
+    { "name": "FastAPI", "weight": 8, "role": "AI APIs" },
+    { "name": "PostgreSQL", "weight": 8, "role": "Database" }
   ],
   "exploring": [
     "AI orchestration tools",
     "LangGraph & LangChain workflows",
     "Harness engineering & evals",
-    "AI system design & MCP"
+    "Prompt engineering & MCP"
   ],
   "projects": [
     {
@@ -128,21 +128,27 @@
   ],
   "resources": [
     {
-      "title": "Frontend System Design",
-      "url": "https://worldgyan.com/technology/frontend-system-design/",
-      "description": "Micro-frontends",
-      "action": "Read research paper"
+      "title": "Kundli Studio (Private Repo)",
+      "url": "https://kundli.worldgyan.com/",
+      "description": "Live LangGraph & AI orchestration app",
+      "action": "Open live app"
     },
     {
       "title": "Agentic AI Engineering",
       "url": "https://worldgyan.com/technology/production-ai-engineering/",
-      "description": "AI orchestration, retrieval, and evaluations",
+      "description": "AI orchestration, retrieval & evals",
+      "action": "Read research paper"
+    },
+    {
+      "title": "Frontend System Design",
+      "url": "https://worldgyan.com/technology/frontend-system-design/",
+      "description": "Micro-frontends & architecture",
       "action": "Read research paper"
     },
     {
       "title": "Angular Testing Tutorials",
       "url": "https://www.youtube.com/playlist?list=PLqQyE6QNucSfUIpucL_nx7vDuwAa1A_VH",
-      "description": "Unit testing and integration testing",
+      "description": "Unit & integration testing series",
       "action": "Watch video series"
     }
   ],
@@ -160,13 +166,13 @@
     }
   ],
   "architectureLeadership": {
-    "role": "AI Systems",
-    "specialization": "Full-Stack Architecture"
+    "role": "AI Engineering",
+    "specialization": "System Design"
   },
   "worldgyan": {
     "role": "Founder, WorldGyan",
-    "tagline": "Engineering research & education",
-    "scope": "AI engineering, full-stack systems, Angular & practical tutorials",
+    "tagline": "AI engineering research & education",
+    "scope": "AI orchestration, system design & full-stack engineering",
     "logo": "assets/worldgyan-logo-display.webp",
     "wordmark": {
       "world": "#000000",
@@ -182,8 +188,8 @@
     "heroPortrait": "assets/ashutosh-podcast-studio-portrait-hero.jpg"
   },
   "engineeringTerminal": {
-    "focus": ["AI system design", "AI orchestration"],
-    "research": "Harness engineering & AI tool creation"
+    "focus": ["AI engineering", "System design"],
+    "research": "LangGraph · harness eng · AI tools"
   },
   "engineeringDirection": [
     {
@@ -195,7 +201,7 @@
       "detail": "Evals · guardrails · reliability"
     },
     {
-      "title": "AI System Design",
+      "title": "Prompt & Tool Design",
       "detail": "MCP · APIs · state · AWS"
     }
   ]

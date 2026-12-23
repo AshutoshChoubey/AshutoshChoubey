@@ -8,12 +8,12 @@ Prepared 16 October 2026. These are concrete recommendations. **No account field
 | --- | --- | --- |
 | Username | `AshutoshChoubey` | Preserve `AshutoshChoubey`. |
 | Display name | Ashutosh Kumar Chaubey | **Ashutosh Kumar Choubey**. |
-| Bio | Senior UI Engineer @ Google (via Hitachi Digital), followed by tenure, skills and architecture wording. | **AI Engineer & Full-Stack Software Engineer \| LangGraph · LangChain · Angular · Java · FastAPI · PostgreSQL · AWS \| Founder, WorldGyan** |
+| Bio | Senior UI Engineer @ Google (via Hitachi Digital), followed by tenure, skills and architecture wording. | **AI Engineering & System Design \| LangGraph · AI Orchestration · Foundation: Angular, Java, gRPC, FastAPI, PostgreSQL, AWS \| Founder, WorldGyan** |
 | Website | `WorldGyan.com` | **https://me.worldgyan.com/** |
 | Company | Hitachi Digital | Preserve Hitachi Digital. |
 | Location | India | Preserve India. |
 
-The proposed bio is **129 characters**, including spaces and separators, below the requested 160-character limit. It positions Ashutosh as an AI Engineer & Full-Stack Software Engineer across his full stack. The professional portfolio becomes the account website; WorldGyan remains directly linked in the README.
+The proposed bio is **136 characters**, including spaces and separators, below the requested 160-character limit. It positions Ashutosh cleanly in AI Engineering & System Design backed by his full-stack foundation. The professional portfolio becomes the account website; WorldGyan remains directly linked in the README.
 
 Preserve every existing social entry unless the user separately approves a specific edit. The canonical destinations supplied for this work remain exact:
 

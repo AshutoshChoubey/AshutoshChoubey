@@ -6,25 +6,27 @@ const xml = value => String(value).replace(/[&<>]/g, character => ({ '&': '&amp;
 const quote = value => `'${value.replaceAll("'", "\\'")}'`;
 
 function terminalContent(config) {
-  const { primary } = config.technology;
-  const ui = primary.filter(name => ['Angular', 'TypeScript'].includes(name));
-  const backend = primary.filter(name => ['Java', 'FastAPI', 'PostgreSQL'].includes(name));
-  return { ...config.engineeringTerminal, ui, backend, ai: ['LangGraph', 'LangChain', 'MCP'] };
+  return {
+    focus: config.engineeringTerminal.focus,
+    ai: ['LangGraph', 'LangChain', 'MCP'],
+    foundation: ['Angular', 'Java', 'gRPC', 'PostgreSQL'],
+    apis: ['FastAPI', 'Python', 'Node.js', 'AWS'],
+    research: config.engineeringTerminal.research,
+  };
 }
 
 export function terminalAlt(config) {
-  const { focus, ui, backend, ai, research } = terminalContent(config);
-  return `Ashutosh's engineering.ts. Focus areas include ${focus.join(' and ')}. Full-stack includes ${[...ui, ...backend].join(', ')}. AI stack includes ${ai.join(', ')}. Building ${research}.`;
+  const { focus, ai, foundation, apis, research } = terminalContent(config);
+  return `Ashutosh's engineering.ts. Focus areas: ${focus.join(' and ')}. AI stack: ${ai.join(', ')}. Foundation: ${foundation.join(', ')}. APIs & cloud: ${apis.join(', ')}. Craft: ${research}.`;
 }
 
-function codeLines({ focus, ui, backend, ai, research }) {
+function codeLines({ focus, ai, foundation, apis, research }) {
   return [
     [['const', accent], [' engineering = {', foreground]],
     [['  focus: [', foreground], [focus.map(area => quote(area.toLowerCase())).join(', '), ink], ['],', foreground]],
-    [['  ui: [', foreground], [ui.map(quote).join(', '), ink], ['],', foreground]],
-    [['  api: [', foreground], [backend.map(quote).join(', '), ink], ['],', foreground]],
     [['  ai: [', foreground], [ai.map(quote).join(', '), ink], ['],', foreground]],
-    [['  cloud: [', foreground], [quote('AWS'), ink], [', ', foreground], [quote('Docker'), ink], ['],', foreground]],
+    [['  base: [', foreground], [foundation.map(quote).join(', '), ink], ['],', foreground]],
+    [['  apis: [', foreground], [apis.map(quote).join(', '), ink], ['],', foreground]],
     [['  craft: ', foreground], [quote(research), ink], [',', foreground]],
     [['}', foreground], [' as const', accent], [';', foreground]],
   ];

@@ -123,15 +123,15 @@
     <g class="mono" font-size="13">
       <!-- 01 whoami -->
       <g clip-path="url(#t-c0)"><text x="72" y="128" fill="#C77B9B">$</text><text x="94" y="128" fill="#F8F0F3">whoami</text></g>
-      <g clip-path="url(#t-c1)"><text x="72" y="153" fill="#701A3D">→</text><text x="94" y="153" fill="#B6A3AC">Ashutosh Kumar Choubey · AI Engineer · Full-Stack Software Engineer</text></g>
+      <g clip-path="url(#t-c1)"><text x="72" y="153" fill="#701A3D">→</text><text x="94" y="153" fill="#B6A3AC">Ashutosh Kumar Choubey · AI Engineering &amp; System Design</text></g>
 
       <!-- 02 focus.txt -->
       <g clip-path="url(#t-c2)"><text x="72" y="178" fill="#C77B9B">$</text><text x="94" y="178" fill="#F8F0F3">cat focus.txt</text></g>
-      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">AI Orchestration · AI System Design · Full-Stack</text></g>
+      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">AI Engineering · AI Orchestration · System Design</text></g>
 
       <!-- 03 platform.txt -->
-      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat stack.txt</text></g>
-      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · FastAPI · PostgreSQL · AWS</text></g>
+      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat foundation.txt</text></g>
+      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · gRPC · PostgreSQL · FastAPI · AWS</text></g>
 
       <!-- 04 shipped -->
       <g clip-path="url(#t-c6)"><text x="72" y="278" fill="#C77B9B">$</text><text x="94" y="278" fill="#F8F0F3">ls ./labs</text></g>
@@ -149,13 +149,13 @@
 
     <!-- Right Column: Architecture Capability Cards -->
     <g class="t-card" style="animation-delay:0.36s">
-      <!-- Card 1: Full-Stack Architecture -->
+      <!-- Card 1: Full-Stack Foundation -->
       <g transform="translate(830 40)">
         <rect width="330" height="96" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="78" stroke="#C77B9B" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Full-Stack Architecture</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · PostgreSQL</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Micro-frontends, signals &amp; enterprise APIs</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Engineering Foundation</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · gRPC · PG</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">FastAPI, Python, Node.js &amp; AWS</text>
       </g>
 
       <!-- Card 2: AI Engineering -->

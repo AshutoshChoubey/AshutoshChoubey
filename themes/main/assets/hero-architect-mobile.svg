@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" role="img" aria-labelledby="hero-t hero-d">
-  <title id="hero-t">Ashutosh Kumar Choubey · AI Engineer · Full-Stack Software Engineer</title>
-  <desc id="hero-d">AI Orchestration · AI System Design · Frontend Architecture · Angular · Java. Ashutosh seated in a podcast studio.</desc>
+  <title id="hero-t">Ashutosh Kumar Choubey · AI Engineering &amp; System Design</title>
+  <desc id="hero-d">AI Orchestration · Agentic Systems · Frontend Foundation. Ashutosh seated in a podcast studio.</desc>
   <defs>
 
     <linearGradient id="cyber-bg" x1="0" y1="0" x2="1" y2="1">
@@ -56,8 +56,8 @@
   <text class="mono" x="28" y="54" font-size="16" fill="#E5B5C7">~/ashutosh</text>
   <text class="sans" x="27" y="118" font-size="42" font-weight="760" fill="#F8F0F3">Ashutosh</text>
   <text class="sans" x="27" y="163" font-size="39" font-weight="760" fill="#F8F0F3">Kumar Choubey</text>
-  <text class="sans" x="28" y="214" font-size="15.5" font-weight="650" fill="#E5B5C7">AI Engineer · Full-Stack Software Engineer</text>
+  <text class="sans" x="28" y="214" font-size="19" font-weight="650" fill="#E5B5C7">AI Engineering &amp; System Design</text>
   <path d="M28 241H320M28 304H512" fill="none" stroke="#54253A"/>
-  <text class="sans" x="28" y="275" font-size="17" fill="#E5B5C7">LangGraph · Angular · Java</text>
-  <text class="sans" x="270" y="332" font-size="11.5" text-anchor="middle" fill="#E5B5C7">AI Orchestration · AI System Design · Frontend Architecture · Angular · Java</text>
+  <text class="sans" x="28" y="275" font-size="16.5" fill="#E5B5C7">LangGraph · Harness Eng · MCP</text>
+  <text class="sans" x="270" y="332" font-size="13.5" text-anchor="middle" fill="#E5B5C7">AI Orchestration · Agentic Systems · Frontend Foundation</text>
 </svg>

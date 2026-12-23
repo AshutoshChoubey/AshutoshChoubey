@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 288" width="672" height="432" role="img" aria-labelledby="title desc">
   <title id="title">engineering.ts</title>
-  <desc id="desc">Ashutosh's engineering.ts. Focus areas include AI system design and AI orchestration. Full-stack includes Angular, TypeScript, Java, FastAPI, PostgreSQL. AI stack includes LangGraph, LangChain, MCP. Building Harness engineering &amp; AI tool creation.</desc>
+  <desc id="desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, gRPC, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools.</desc>
   <defs><linearGradient id="surface" x2=".75" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient></defs>
   <style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
   <rect x=".5" y=".5" width="447" height="287" rx="12" fill="url(#surface)" stroke="#54253A"/>
@@ -11,17 +11,15 @@
   <text x="17" y="76" fill="#C77B9B" font-size="11">01</text>
   <text x="51" y="76" class="code-line source-1" xml:space="preserve" font-size="12"><tspan fill="#C77B9B">const</tspan><tspan fill="#F8F0F3"> engineering = {</tspan></text>
   <text x="17" y="99" fill="#C77B9B" font-size="11">02</text>
-  <text x="51" y="99" class="code-line source-2" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  focus: [</tspan><tspan fill="#E5B5C7">'ai system design', 'ai orchestration'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="51" y="99" class="code-line source-2" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  focus: [</tspan><tspan fill="#E5B5C7">'ai engineering', 'system design'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="17" y="122" fill="#C77B9B" font-size="11">03</text>
-  <text x="51" y="122" class="code-line source-3" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  ui: [</tspan><tspan fill="#E5B5C7">'Angular', 'TypeScript'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="51" y="122" class="code-line source-3" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  ai: [</tspan><tspan fill="#E5B5C7">'LangGraph', 'LangChain', 'MCP'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="17" y="145" fill="#C77B9B" font-size="11">04</text>
-  <text x="51" y="145" class="code-line source-4" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  api: [</tspan><tspan fill="#E5B5C7">'Java', 'FastAPI', 'PostgreSQL'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="51" y="145" class="code-line source-4" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  base: [</tspan><tspan fill="#E5B5C7">'Angular', 'Java', 'gRPC', 'PostgreSQL'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="17" y="168" fill="#C77B9B" font-size="11">05</text>
-  <text x="51" y="168" class="code-line source-5" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  ai: [</tspan><tspan fill="#E5B5C7">'LangGraph', 'LangChain', 'MCP'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="51" y="168" class="code-line source-5" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  apis: [</tspan><tspan fill="#E5B5C7">'FastAPI', 'Python', 'Node.js', 'AWS'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="17" y="191" fill="#C77B9B" font-size="11">06</text>
-  <text x="51" y="191" class="code-line source-6" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  cloud: [</tspan><tspan fill="#E5B5C7">'AWS'</tspan><tspan fill="#F8F0F3">, </tspan><tspan fill="#E5B5C7">'Docker'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="51" y="191" class="code-line source-6" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  craft: </tspan><tspan fill="#E5B5C7">'LangGraph · harness eng · AI tools'</tspan><tspan fill="#F8F0F3">,</tspan></text>
   <text x="17" y="214" fill="#C77B9B" font-size="11">07</text>
-  <text x="51" y="214" class="code-line source-7" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">  craft: </tspan><tspan fill="#E5B5C7">'Harness engineering &amp; AI tool creation'</tspan><tspan fill="#F8F0F3">,</tspan></text>
-  <text x="17" y="237" fill="#C77B9B" font-size="11">08</text>
-  <text x="51" y="237" class="code-line source-8" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">}</tspan><tspan fill="#C77B9B"> as const</tspan><tspan fill="#F8F0F3">;</tspan></text>
+  <text x="51" y="214" class="code-line source-7" xml:space="preserve" font-size="12"><tspan fill="#F8F0F3">}</tspan><tspan fill="#C77B9B"> as const</tspan><tspan fill="#F8F0F3">;</tspan></text>
 </svg>

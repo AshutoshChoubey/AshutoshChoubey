@@ -9,7 +9,7 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
     const w=m?420:960,h=m?420:460,x=w/2,deck=m?265:310;
     let b=`<ellipse cx="${w*.8}" cy="170" rx="${m?170:300}" ry="230" fill="url(#paper-light)"/>`;
     b+=`<image x="${m?24:40}" y="20" width="48" height="48" href="${logoUri}"/>`;
-    b+=l(m?94:110,48,'AI ENGINEER / FULL-STACK / SYSTEMS','#526179');
+    b+=l(m?94:110,48,'AI ENGINEERING / SYSTEM DESIGN','#526179');
     b+=path(`M${m?24:40} 82H${w-(m?24:40)}`,'#DCE5F1','class="trace"');
     if(!m) b+=`<g opacity=".22">${plane(42,161,86,0)}${plane(42,186,86,1)}${plane(42,211,86,2)}</g>`;
     b+=t(x,m?144:170,c.identity.name,m?28:51,'url(#ink)','class="rise" font-weight="700" letter-spacing="-.8" text-anchor="middle"');
@@ -23,10 +23,10 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
     b+=`<ellipse class="aurora" cx="${x}" cy="${h+70}" rx="${w*.55}" ry="200" fill="url(#cyan-halo)"/>`;
     b+=trace(`M0 ${deck}H${w}`)+stream(`M0 ${deck}H${w}`);
     if(m) {
-      b+=t(x,302,'AI Orchestration · AI System Design',16,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
-      b+=t(x,351,'Angular · Java · FastAPI · AWS',17,'#73DEFF','class="ai-glow" text-anchor="middle"');
+      b+=t(x,302,'AI Orchestration · Agentic Systems',16,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
+      b+=t(x,351,'LangGraph · FastAPI · Java · gRPC',16,'#73DEFF','class="ai-glow" text-anchor="middle"');
     } else {
-      b+=t(x,365,c.identity.specializations,19,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
+      b+=t(x,365,c.identity.specializations,21,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
     }
     return{w,h,b,light:true};
   }
@@ -34,7 +34,7 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
     const w=m?420:960,h=m?794:528;
     let b=atmosphere(w,h)+sectionHeader('01','ENGINEERING SYSTEMS',w,m);
     if(m) {
-      b+=l(28,80,'CORE / FULL-STACK & AI SYSTEMS');
+      b+=l(28,80,'CORE / AI ENGINEERING & SYSTEM DESIGN');
       b+=path('M43 119V430','#345170');
       c.capabilities.forEach((v,i)=>{
         const y=96+i*91;
@@ -57,7 +57,7 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
       b+=t(28,757,'LangGraph · LangChain · MCP · Evals',17,'#C5D3E4');
       b+=t(28,780,'Harness engineering · AI tool creation',15,'#A8B7CC');
     } else {
-      b+=l(42,81,'CORE / FULL-STACK & AI SYSTEMS');
+      b+=l(42,81,'CORE / AI ENGINEERING & SYSTEM DESIGN');
       b+=`<ellipse cx="480" cy="213" rx="150" ry="140" fill="url(#cyan-halo)"/>`;
       b+=`<g class="system-orbit" fill="none" stroke="#3F6C96" stroke-opacity=".6"><ellipse cx="480" cy="215" rx="98" ry="122" transform="rotate(35 480 215)"/><ellipse cx="480" cy="215" rx="122" ry="42" transform="rotate(-35 480 215)"/></g>`;
       b+=`<g transform="translate(480 215)"><g class="halo-orbit" fill="none" stroke="#73DEFF" stroke-opacity=".7"><circle r="111" stroke-dasharray="28 21 6 21"/><circle cx="111" r="4" fill="#73DEFF"/></g></g>`;
@@ -81,7 +81,7 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
         b+=`<g transform="translate(${x+247} 422)"><circle class="beacon" r="10" fill="none" stroke="#73DEFF"/><circle r="3" fill="#73DEFF"/></g>`;
         if(i<2)b+=trace(`M${x+272} 436H${x+302}`)+stream(`M${x+272} 436H${x+302}`);
       });
-      b+=t(42,505,'LangGraph · LangChain · FastAPI · PostgreSQL · AWS · MCP',18,'#C5D3E4');
+      b+=t(42,505,'LangGraph · LangChain · Prompt Engineering · gRPC · FastAPI · AWS',17,'#C5D3E4');
     }
     return{w,h,b};
   }

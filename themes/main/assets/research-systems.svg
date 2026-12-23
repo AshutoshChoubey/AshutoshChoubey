@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="res-t res-d">
   <title id="res-t">WorldGyan — Engineering Shared &amp; Research Systems</title>
-  <desc id="res-d">Frontend System Design — Micro-frontends. Agentic AI Engineering — AI orchestration, retrieval, and evaluations. Angular Testing Tutorials — Unit testing and integration testing.</desc>
+  <desc id="res-d">Kundli Studio (Private Repo) — Live LangGraph &amp; AI orchestration app. Agentic AI Engineering — AI orchestration, retrieval &amp; evals. Frontend System Design — Micro-frontends &amp; architecture. Angular Testing Tutorials — Unit &amp; integration testing series.</desc>
   <defs>
     
     <linearGradient id="cyber-bg" x1="0" y1="0" x2="1" y2="1">
@@ -99,24 +99,31 @@
     <!-- Research topics and corresponding README actions -->
     <g class="res-in" style="animation-delay: 0.25s;">
       <g transform="translate(56 150)">
-        <rect width="344" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
+        <rect width="251" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <line x1="16" y1="20" x2="16" y2="100" stroke="#E5B5C7" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="15" font-weight="600" fill="#F8F0F3">Frontend System Design</text>
-        <text class="sans" x="32" y="62" font-size="12.5" fill="#B6A3AC">Micro-frontends</text>
-        <text class="mono" x="32" y="92" font-size="11" font-weight="600" fill="#E5B5C7">Read research paper →</text>
+        <text class="sans" x="32" y="38" font-size="13.5" font-weight="600" fill="#F8F0F3">Kundli Studio (Private Repo)</text>
+        <text class="sans" x="32" y="62" font-size="11" fill="#B6A3AC">Live LangGraph &amp; AI orchestration app</text>
+        <text class="mono" x="32" y="92" font-size="11" font-weight="600" fill="#E5B5C7">Open live app →</text>
       </g>
-      <g transform="translate(428 150)">
-        <rect width="344" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
+      <g transform="translate(335 150)">
+        <rect width="251" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <line x1="16" y1="20" x2="16" y2="100" stroke="#C77B9B" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="15" font-weight="600" fill="#F8F0F3">Agentic AI Engineering</text>
-        <text class="sans" x="32" y="62" font-size="12.5" fill="#B6A3AC">AI orchestration, retrieval, and evaluations</text>
+        <text class="sans" x="32" y="38" font-size="13.5" font-weight="600" fill="#F8F0F3">Agentic AI Engineering</text>
+        <text class="sans" x="32" y="62" font-size="11" fill="#B6A3AC">AI orchestration, retrieval &amp; evals</text>
         <text class="mono" x="32" y="92" font-size="11" font-weight="600" fill="#E5B5C7">Read research paper →</text>
       </g>
-      <g transform="translate(800 150)">
-        <rect width="344" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
+      <g transform="translate(614 150)">
+        <rect width="251" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <line x1="16" y1="20" x2="16" y2="100" stroke="#701A3D" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="15" font-weight="600" fill="#F8F0F3">Angular Testing Tutorials</text>
-        <text class="sans" x="32" y="62" font-size="12.5" fill="#B6A3AC">Unit testing and integration testing</text>
+        <text class="sans" x="32" y="38" font-size="13.5" font-weight="600" fill="#F8F0F3">Frontend System Design</text>
+        <text class="sans" x="32" y="62" font-size="11" fill="#B6A3AC">Micro-frontends &amp; architecture</text>
+        <text class="mono" x="32" y="92" font-size="11" font-weight="600" fill="#E5B5C7">Read research paper →</text>
+      </g>
+      <g transform="translate(893 150)">
+        <rect width="251" height="120" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
+        <line x1="16" y1="20" x2="16" y2="100" stroke="#E5B5C7" stroke-width="3" stroke-linecap="round"/>
+        <text class="sans" x="32" y="38" font-size="13.5" font-weight="600" fill="#F8F0F3">Angular Testing Tutorials</text>
+        <text class="sans" x="32" y="62" font-size="11" fill="#B6A3AC">Unit &amp; integration testing series</text>
         <text class="mono" x="32" y="92" font-size="11" font-weight="600" fill="#E5B5C7">Watch video series →</text>
       </g>
     </g>
