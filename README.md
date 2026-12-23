@@ -44,7 +44,7 @@
 
 <img src="./themes/main/assets/ai-orchestration.svg" width="100%" alt="Diagram of an AI orchestration and harness engineering Plan–Act–Reflect workflow using LangGraph, LangChain, FastAPI, MCP, and evaluation guardrails.">
 
-Transitioning deeply into dedicated AI Engineering & System Design: multi-agent orchestration, harness engineering, prompt engineering, MCP integrations, evaluation pipelines, and reliable human-in-the-loop workflows.
+Actively working in AI Engineering & System Design: multi-agent orchestration, harness engineering, prompt engineering, MCP integrations, evaluation pipelines, and reliable human-in-the-loop workflows.
 
 <h2><img src="./themes/main/assets/title-part05.svg" width="100%" alt="05 · Selected Engineering Labs &amp; Projects"></h2>
 
