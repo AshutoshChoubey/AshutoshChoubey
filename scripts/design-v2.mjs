@@ -9,24 +9,24 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
     const w=m?420:960,h=m?420:460,x=w/2,deck=m?265:310;
     let b=`<ellipse cx="${w*.8}" cy="170" rx="${m?170:300}" ry="230" fill="url(#paper-light)"/>`;
     b+=`<image x="${m?24:40}" y="20" width="48" height="48" href="${logoUri}"/>`;
-    b+=l(m?94:110,48,'FRONTEND / SYSTEMS / DESIGN','#526179');
+    b+=l(m?94:110,48,'AI ENGINEER / FULL-STACK / SYSTEMS','#526179');
     b+=path(`M${m?24:40} 82H${w-(m?24:40)}`,'#DCE5F1','class="trace"');
     if(!m) b+=`<g opacity=".22">${plane(42,161,86,0)}${plane(42,186,86,1)}${plane(42,211,86,2)}</g>`;
     b+=t(x,m?144:170,c.identity.name,m?28:51,'url(#ink)','class="rise" font-weight="700" letter-spacing="-.8" text-anchor="middle"');
     const left=m?12:75,rw=w-left*2,ry=m?174:205,rh=m?52:58;
     b+=r(left,ry,rw,rh,'#0B1225',12,'stroke="#3D5878"');
     b+=path(`M${left+13} ${ry+1}H${w-left-13}`,'#73DEFF','class="trace"');
-    b+=t(x,ry+(m?32:36),c.identity.headline,m?16:20,'#FFFFFF','class="role-enter" text-anchor="middle" font-weight="600"');
+    b+=t(x,ry+(m?31:36),c.identity.headline,m?14:19,'#FFFFFF','class="role-enter" text-anchor="middle" font-weight="600"');
     b+=stream(`M${left+16} ${ry+rh-5}H${w-left-16}`);
     b+=line(x-25,deck-16,x+25,deck-16,'#C65A0A','stroke-width="2"');
     b+=r(0,deck,w,h-deck,'#0B1225',0);
     b+=`<ellipse class="aurora" cx="${x}" cy="${h+70}" rx="${w*.55}" ry="200" fill="url(#cyan-halo)"/>`;
     b+=trace(`M0 ${deck}H${w}`)+stream(`M0 ${deck}H${w}`);
     if(m) {
-      b+=t(x,302,'Frontend Architecture · System Design',17,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
-      b+=t(x,351,'AI Orchestration',20,'#73DEFF','class="ai-glow" text-anchor="middle"');
+      b+=t(x,302,'AI Orchestration · AI System Design',16,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
+      b+=t(x,351,'Angular · Java · FastAPI · AWS',17,'#73DEFF','class="ai-glow" text-anchor="middle"');
     } else {
-      b+=t(x,365,c.identity.specializations,24,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
+      b+=t(x,365,c.identity.specializations,19,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
     }
     return{w,h,b,light:true};
   }
@@ -34,19 +34,19 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
     const w=m?420:960,h=m?794:528;
     let b=atmosphere(w,h)+sectionHeader('01','ENGINEERING SYSTEMS',w,m);
     if(m) {
-      b+=l(28,80,'ESTABLISHED / FRONTEND ENGINEERING');
+      b+=l(28,80,'CORE / FULL-STACK & AI SYSTEMS');
       b+=path('M43 119V430','#345170');
       c.capabilities.forEach((v,i)=>{
         const y=96+i*91;
         b+=`<g class="card-enter step-${i}">`+card(66,y,326,73)+dot(43,y+35,i===0?'#F59E0B':'#73DEFF',4);
         b+=line(47,y+35,66,y+35,'#4E88BF');
         b+=t(83,y+30,v.title,v.title.length>23?21:23,'#FFFFFF','font-weight="600"');
-        b+=t(83,y+55,v.detail,17,'#B7C9DE')+`</g>`;
+        b+=t(83,y+55,v.detail,v.detail.length>32?14:17,'#B7C9DE')+`</g>`;
         b+=stream(`M43 ${y+35}H66`);
       });
       b+=trace('M43 131V404')+stream('M43 131V404');
       b+=line(28,465,392,465,'#345170');
-      b+=l(28,495,'EXPLORING / AI ENGINEERING','#73DEFF');
+      b+=l(28,495,'SPECIALIZED / AI ENGINEERING','#73DEFF');
       c.engineeringDirection.forEach((v,i)=>{
         const y=518+i*72;
         b+=`<g class="card-enter step-${i+1}">`+card(66,y,326,57)+dot(43,y+28,'#F59E0B',3);
@@ -54,10 +54,10 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
         b+=t(83,y+46,v.detail,17,'#B7C9DE')+`</g>`;
         if(i<2)b+=trace(`M43 ${y+28}V${y+100}`)+stream(`M43 ${y+28}V${y+100}`);
       });
-      b+=t(28,757,'LLM Integration · MCP · Evaluations',17,'#C5D3E4');
-      b+=t(28,780,'Human review · Reliable AI workflows',15,'#A8B7CC');
+      b+=t(28,757,'LangGraph · LangChain · MCP · Evals',17,'#C5D3E4');
+      b+=t(28,780,'Harness engineering · AI tool creation',15,'#A8B7CC');
     } else {
-      b+=l(42,81,'ESTABLISHED / FRONTEND ENGINEERING');
+      b+=l(42,81,'CORE / FULL-STACK & AI SYSTEMS');
       b+=`<ellipse cx="480" cy="213" rx="150" ry="140" fill="url(#cyan-halo)"/>`;
       b+=`<g class="system-orbit" fill="none" stroke="#3F6C96" stroke-opacity=".6"><ellipse cx="480" cy="215" rx="98" ry="122" transform="rotate(35 480 215)"/><ellipse cx="480" cy="215" rx="122" ry="42" transform="rotate(-35 480 215)"/></g>`;
       b+=`<g transform="translate(480 215)"><g class="halo-orbit" fill="none" stroke="#73DEFF" stroke-opacity=".7"><circle r="111" stroke-dasharray="28 21 6 21"/><circle cx="111" r="4" fill="#73DEFF"/></g></g>`;
@@ -68,11 +68,11 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
         b+=`<g class="card-enter step-${i}">${card(x,y,305,90)}`;
         b+=l(x+18,y+23,`0${i+1}`,i===0?'#F8BF5C':'#73DEFF');
         b+=t(x+18,y+49,v.title,21,'#FFFFFF','font-weight="600"');
-        b+=t(x+18,y+73,v.detail,16,'#B7C9DE')+`</g>`;
+        b+=t(x+18,y+73,v.detail,v.detail.length>32?13.5:16,'#B7C9DE')+`</g>`;
         b+=trace(`M${i%2===0?347:613} ${y+45}H${i%2===0?405:555}V215`)+stream(`M${i%2===0?347:613} ${y+45}H${i%2===0?405:555}V215`);
       });
       b+=line(42,345,918,345,'#345170');
-      b+=l(42,375,'EXPLORING / AI ENGINEERING','#73DEFF');
+      b+=l(42,375,'SPECIALIZED / AI ENGINEERING','#73DEFF');
       c.engineeringDirection.forEach((v,i)=>{
         const x=42+i*302;
         b+=`<g class="card-enter step-${i+1}">`+card(x,400,272,73);
@@ -81,17 +81,17 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
         b+=`<g transform="translate(${x+247} 422)"><circle class="beacon" r="10" fill="none" stroke="#73DEFF"/><circle r="3" fill="#73DEFF"/></g>`;
         if(i<2)b+=trace(`M${x+272} 436H${x+302}`)+stream(`M${x+272} 436H${x+302}`);
       });
-      b+=t(42,505,'LLM Integration · MCP · Evaluations · Human Review',18,'#C5D3E4');
+      b+=t(42,505,'LangGraph · LangChain · FastAPI · PostgreSQL · AWS · MCP',18,'#C5D3E4');
     }
     return{w,h,b};
   }
   function ai(m) {
     const w=m?420:960,h=m?644:474;
-    let b=atmosphere(w,h)+sectionHeader('03','AI ARCHITECTURE / RESEARCH',w,m);
+    let b=atmosphere(w,h)+sectionHeader('03','AI ORCHESTRATION & HARNESS ENGINEERING',w,m);
     if(m) {
-      b+=t(28,98,'AI architecture.',29,'#FFFFFF','font-weight="600"');
-      b+=t(28,132,'Intelligent systems.',29,'#73DEFF','font-weight="600"');
-      b+=l(28,162,'CONCEPTUAL / EXPLORING');
+      b+=t(28,98,'AI orchestration.',29,'#FFFFFF','font-weight="600"');
+      b+=t(28,132,'Harness engineering.',29,'#73DEFF','font-weight="600"');
+      b+=l(28,162,'AI SYSTEM DESIGN / TOOL CREATION');
       b+=card(28,185,364,68)+t(48,214,'Intent & context',21,'#FFFFFF','font-weight="600"')+t(48,239,'Goals · retrieval · boundaries',15,'#B7C9DE');
       b+=trace('M210 253V284')+stream('M210 253V284');
       b+=r(28,284,364,128,'url(#orchestrator)',14,'stroke="#5BB6E3"');
@@ -99,31 +99,31 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
       b+=t(48,345,'AI Orchestration',27,'#FFFFFF','font-weight="600"');
       b+=t(48,373,'Plan  →  Act  →  Reflect',18,'#D8EEFA');
       b+=`<g transform="translate(354 309)"><circle class="beacon" r="8" fill="none" stroke="#73DEFF"/><circle r="3" fill="#73DEFF"/></g>`;
-      b+=t(48,397,'LLMs · tool contracts · workflow state',15,'#B7C9DE');
+      b+=t(48,397,'LangGraph · LangChain · state',15,'#B7C9DE');
       b+=trace('M210 412V439')+stream('M210 412V439');
-      b+=card(28,439,364,66)+t(48,469,'Tools & knowledge',21,'#FFFFFF','font-weight="600"')+t(48,493,'MCP · APIs · grounded context',15,'#B7C9DE');
+      b+=card(28,439,364,66)+t(48,469,'Tools & knowledge',21,'#FFFFFF','font-weight="600"')+t(48,493,'MCP · FastAPI · PostgreSQL · AWS',15,'#B7C9DE');
       b+=trace('M210 505V532')+stream('M210 505V532');
-      b+=card(28,532,364,66)+t(48,562,'Evaluate & review',21,'#FFFFFF','font-weight="600"')+t(48,586,'Quality · observability · human decisions',15,'#B7C9DE');
-      b+=t(28,628,'Research direction · learning in progress',15,'#A8B7CC');
+      b+=card(28,532,364,66)+t(48,562,'Harness & evals',21,'#FFFFFF','font-weight="600"')+t(48,586,'Quality · guardrails · human review',15,'#B7C9DE');
+      b+=t(28,628,'Reliable AI orchestration & tool creation',15,'#A8B7CC');
     } else {
-      b+=t(42,104,'AI architecture. Intelligent systems.',34,'#FFFFFF','font-weight="600" letter-spacing="-.5"');
-      b+=l(42,136,'CONCEPTUAL WORKFLOW / EXPLORING');
+      b+=t(42,104,'AI orchestration. Harness engineering.',34,'#FFFFFF','font-weight="600" letter-spacing="-.5"');
+      b+=l(42,136,'AI SYSTEM DESIGN / TOOL CREATION');
       b+=`<ellipse class="aurora" cx="480" cy="257" rx="205" ry="145" fill="url(#cyan-halo)"/>`;
       b+=card(42,174,236,79)+t(60,208,'Intent & context',21,'#FFFFFF','font-weight="600"')+t(60,234,'Goals · retrieval · boundaries',15,'#B7C9DE');
-      b+=card(42,285,236,73)+t(60,316,'LLM Integration',21,'#FFFFFF','font-weight="600"')+t(60,339,'Typed model & tool contracts',15,'#B7C9DE');
+      b+=card(42,285,236,73)+t(60,316,'LangGraph & LangChain',18,'#FFFFFF','font-weight="600"')+t(60,339,'Typed agent & tool contracts',15,'#B7C9DE');
       b+=r(327,174,306,184,'url(#orchestrator)',17,'stroke="#5BB6E3"');
       b+=l(350,205,'AGENTIC AI','#A5E4FA');
       b+=`<g transform="translate(602 200)"><circle class="beacon" r="10" fill="none" stroke="#73DEFF"/><circle r="3" fill="#73DEFF"/></g>`;
       b+=t(350,247,'AI Orchestration',27,'#FFFFFF','font-weight="600"');
       b+=line(350,265,610,265,'#4D7A9E');
       b+=t(350,298,'Plan  →  Act  →  Reflect',21,'#D8EEFA');
-      b+=t(350,332,'State · coordination · tool use',16,'#B7C9DE');
-      b+=card(682,174,236,79)+t(700,208,'Tools & knowledge',21,'#FFFFFF','font-weight="600"')+t(700,234,'MCP · APIs · grounded context',15,'#B7C9DE');
-      b+=card(682,285,236,73)+t(700,316,'Evaluate & review',21,'#FFFFFF','font-weight="600"')+t(700,339,'Quality · human decisions',15,'#B7C9DE');
+      b+=t(350,332,'State · coordination · tool creation',15,'#B7C9DE');
+      b+=card(682,174,236,79)+t(700,208,'Tools & APIs',21,'#FFFFFF','font-weight="600"')+t(700,234,'MCP · FastAPI · PostgreSQL',15,'#B7C9DE');
+      b+=card(682,285,236,73)+t(700,316,'Harness & evals',21,'#FFFFFF','font-weight="600"')+t(700,339,'Guardrails · human decisions',15,'#B7C9DE');
       ['M278 213H302V236H327','M278 321H302V294H327','M633 236H657V213H682','M633 294H657V321H682'].forEach(d=>{b+=trace(d);b+=stream(d);});
       b+=path('M800 358V393H160V358','#51799F','stroke-dasharray="4 6"')+stream('M800 358V393H160V358');
-      b+=r(360,381,240,24,'#11223A',4)+l(480,398,'HUMAN REVIEW & FEEDBACK','#B7C9DE','text-anchor="middle"');
-      b+=t(42,447,'Exploring reliable, human-reviewed AI applications.',20,'#C5D3E4');
+      b+=r(340,381,280,24,'#11223A',4)+l(480,398,'HARNESS EVALS & HUMAN REVIEW','#B7C9DE','text-anchor="middle"');
+      b+=t(42,447,'Building reliable AI orchestration tools and full-stack systems.',20,'#C5D3E4');
     }
     return{w,h,b};
   }

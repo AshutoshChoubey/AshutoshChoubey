@@ -29,7 +29,7 @@
     <text class="tc-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8F0F3">Engineering, <tspan font-style="italic" fill="url(#t-sheen-part07)">shared.</tspan></text>
   </g>
   <g class="tc-in tc-d3">
-    <text class="tc-sans" x="1160" y="34" text-anchor="end" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#B6A3AC">Frontend systems · AI engineering</text>
+    <text class="tc-sans" x="1160" y="34" text-anchor="end" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#B6A3AC">AI systems · full-stack · Angular</text>
   </g>
   <path class="tc-draw" d="M40 106 H1160" stroke="url(#t-line-part07)" stroke-width="1"/>
   <circle cx="40" cy="106" r="7" fill="url(#t-pulse-part07)" opacity="0">

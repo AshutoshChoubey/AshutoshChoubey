@@ -24,17 +24,17 @@ const trace = d => `<path class="trace" d="${d}" fill="none" stroke="url(#signal
 const border = (w,h) => rect(.5,.5,w-1,h-1,'none',18,'stroke="#283950" stroke-opacity=".7"');
 const titles = {
   hero: `${c.identity.name} — ${c.identity.headline}`,
-  expertise: 'Engineering expertise: frontend architecture, enterprise engineering, system design, performance and scalability',
+  expertise: 'Engineering expertise: AI orchestration, full-stack software engineering, AI system design, and frontend architecture',
   technology: `Core technologies: ${c.technology.primary.join(', ')}`,
-  'ai-systems': 'Exploring and researching AI architecture, AI-powered applications, LLMs and agent orchestration',
-  research: 'WorldGyan: technical research and education across software engineering and intelligent systems',
+  'ai-systems': 'AI orchestration, LangGraph, LangChain, harness engineering, AI tool creation, and evaluation workflows',
+  research: 'WorldGyan: technical research and education across AI engineering, full-stack systems, and Angular',
   connect: `${c.identity.name} — ${c.worldgyan.role}`
 };
 const descriptions = {
-  hero: `${c.identity.specializations}. AI engineering and agentic systems are exploration interests.`,
-  expertise: c.capabilities.map(v=>`${v.title}: ${v.detail}`).join('. ')+'. Exploring AI Architecture, Agentic AI, AI Orchestration, LLM Integration, MCP, evaluations and human review.',
+  hero: `${c.identity.specializations}. Building agentic AI orchestration tools and full-stack enterprise systems.`,
+  expertise: c.capabilities.map(v=>`${v.title}: ${v.detail}`).join('. ')+'. LangGraph, LangChain, FastAPI, PostgreSQL, AWS, MCP, harness engineering and AI tool creation.',
   technology: `${c.technology.web}. Supporting: ${c.technology.supporting.join(', ')}. ${c.technology.quality}.`,
-  'ai-systems': `Conceptual research architecture, not a production deployment. ${c.exploring.join('. ')}. Exploring the next generation of intelligent software.`,
+  'ai-systems': `AI orchestration and harness engineering workflow. ${c.exploring.join('. ')}. Building reliable AI-powered software.`,
   research: 'Published research in frontend system design and AI architecture, with practical Angular testing tutorials. Clickable resources are provided in the README.',
   connect: 'Engineer. Architect. Explore. Build. GitHub, LinkedIn, professional portfolio, WorldGyan and YouTube links are provided in the README.'
 };
@@ -52,7 +52,7 @@ function technology(m) {
   if(m) {
     b+=rect(28,78,364,74,'#163052',12,'stroke="#3D6690"');
     b+=text(46,113,c.technology.primary[0],28,'#FFFFFF','font-weight="700"');
-    b+=text(46,137,'Frontend architecture',16,'#A5DFFF');
+    b+=text(46,137,'Frontend & Full-Stack',16,'#A5DFFF');
     b+=text(28,193,c.technology.primary.slice(1,3).join('  /  '),24,'#FFFFFF','font-weight="600"');
     b+=text(28,234,c.technology.primary.slice(3).join('  /  '),23,'#73DEFF','font-weight="600"');
     b+=text(28,274,'HTML5 · CSS3 / SCSS',17,'#CFD9E7');
@@ -67,7 +67,7 @@ function technology(m) {
   } else {
     b+=rect(42,80,226,112,'#163052',12,'stroke="#3D6690"');
     b+=text(56,126,c.technology.primary[0],28,'#FFFFFF','font-weight="700"');
-    b+=text(56,158,'Frontend architecture',16,'#A5DFFF');
+    b+=text(56,158,'Frontend & Full-Stack',16,'#A5DFFF');
     c.technology.primary.slice(1).forEach((s,i)=>{
       const x=298+i*156;
       b+=text(x,119,s,25,i>1?'#73DEFF':'#FFFFFF','font-weight="600"');
@@ -85,13 +85,13 @@ function research(m) {
   const w=m?420:960,h=m?255:222;
   let b=sectionHeader('04','RESEARCH & KNOWLEDGE',w,m,true);
   b+=text(m?28:42,m?98:103,'Engineering, shared.',m?29:35,'#0B1225','font-weight="700"');
-  b+=text(m?28:42,m?129:139,'Frontend systems, AI architecture & practical tutorials.',m?14:18,'#526179');
+  b+=text(m?28:42,m?129:139,'AI orchestration, full-stack systems & practical tutorials.',m?13:18,'#526179');
   if(m) {
     b+=line(28,154,392,154,'#DEE5EE');
-    b+=text(28,187,'Frontend systems · AI architecture',18,'#1E40AF','font-weight="600"');
-    b+=text(28,218,'Software engineering · practical tutorials',16,'#526179');
+    b+=text(28,187,'AI systems · Full-stack architecture',17,'#1E40AF','font-weight="600"');
+    b+=text(28,218,'Angular · Java · practical tutorials',16,'#526179');
   } else {
-    b+=text(42,184,'Frontend systems  /  AI architecture  /  Practical tutorials',21,'#1E40AF','font-weight="600"');
+    b+=text(42,184,'AI systems  /  Full-stack architecture  /  Practical tutorials',21,'#1E40AF','font-weight="600"');
     b+=`<path d="M815 95h60v60h-60zM835 75h60v60" fill="none" stroke="#F59E0B" stroke-width="1.3"/>`;
   }
   return {w,h,b,light:true};
@@ -231,7 +231,7 @@ ${contactBadges()}
 
 ${section('01','01 · Engineering Console')}
 
-${mainPanel('terminal-system','Engineering Console: shell profile, frontend systems, project references and AI research.')}
+${mainPanel('terminal-system','Engineering Console: AI engineer and full-stack profile covering Angular, Java, FastAPI, PostgreSQL, LangGraph, LangChain, and harness engineering.')}
 
 <p>
 <picture>
@@ -244,19 +244,19 @@ ${mainPanel('terminal-system','Engineering Console: shell profile, frontend syst
 
 ${section('02','02 · Engineering Systems & Architecture')}
 
-${mainPanel('architecture-leadership','Frontend architecture and design systems, with a focus on Angular state, HTTP request flows and AI research.')}
+${mainPanel('architecture-leadership','AI systems and full-stack architecture across Angular, Java, FastAPI, PostgreSQL, AWS, LangGraph, LangChain, and AI orchestration tools.')}
 
-${mainPanel('engineering-systems','WorldGyan engineering systems: frontend architecture, enterprise integration, system design and performance.')}
+${mainPanel('engineering-systems','WorldGyan engineering systems: AI orchestration, full-stack engineering, AI system design, frontend architecture, and harness engineering.')}
 
 ${section('03','03 · Core Technology')}
 
-${mainImage('technology-core','Technology diagram covering Angular, TypeScript, RxJS, NgRx and supporting tools.')}
+${mainImage('technology-core','Technology diagram covering LangGraph, LangChain, Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS.')}
 
 ${c.classifications.established}
 
-${section('04','04 · AI Systems Lab & Exploration')}
+${section('04','04 · AI Orchestration & Harness Engineering')}
 
-${mainImage('ai-orchestration','Research diagram of a Plan–Act–Reflect workflow, including tool integration and feedback.')}
+${mainImage('ai-orchestration','Diagram of an AI orchestration and harness engineering Plan–Act–Reflect workflow using LangGraph, LangChain, FastAPI, MCP, and evaluation guardrails.')}
 
 ${c.classifications.exploring}
 

@@ -123,23 +123,23 @@
     <g class="mono" font-size="13">
       <!-- 01 whoami -->
       <g clip-path="url(#t-c0)"><text x="72" y="128" fill="#C77B9B">$</text><text x="94" y="128" fill="#F8F0F3">whoami</text></g>
-      <g clip-path="url(#t-c1)"><text x="72" y="153" fill="#701A3D">→</text><text x="94" y="153" fill="#B6A3AC">Ashutosh Kumar Choubey · Senior Software Engineer</text></g>
+      <g clip-path="url(#t-c1)"><text x="72" y="153" fill="#701A3D">→</text><text x="94" y="153" fill="#B6A3AC">Ashutosh Kumar Choubey · AI Engineer · Full-Stack Software Engineer</text></g>
 
       <!-- 02 focus.txt -->
       <g clip-path="url(#t-c2)"><text x="72" y="178" fill="#C77B9B">$</text><text x="94" y="178" fill="#F8F0F3">cat focus.txt</text></g>
-      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">Frontend Architecture · System Design · AI Orchestration</text></g>
+      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">AI Orchestration · AI System Design · Full-Stack</text></g>
 
       <!-- 03 platform.txt -->
-      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat platform.txt</text></g>
-      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">WorldGyan · Engineering research &amp; education</text></g>
+      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat stack.txt</text></g>
+      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · FastAPI · PostgreSQL · AWS</text></g>
 
       <!-- 04 shipped -->
       <g clip-path="url(#t-c6)"><text x="72" y="278" fill="#C77B9B">$</text><text x="94" y="278" fill="#F8F0F3">ls ./labs</text></g>
       <g clip-path="url(#t-c7)"><text x="72" y="303" fill="#701A3D">→</text><text x="94" y="303" fill="#B6A3AC">angular-arch  rxjs-lab  ngrx-effects  typescript-types</text></g>
 
       <!-- 05 principle -->
-      <g clip-path="url(#t-c8)"><text x="72" y="328" fill="#C77B9B">$</text><text x="94" y="328" fill="#F8F0F3">cat research.txt</text></g>
-      <g clip-path="url(#t-c9)"><text x="72" y="353" fill="#701A3D">→</text><text x="94" y="353" fill="#B6A3AC">Tool-using LLMs · evaluation · human review</text></g>
+      <g clip-path="url(#t-c8)"><text x="72" y="328" fill="#C77B9B">$</text><text x="94" y="328" fill="#F8F0F3">cat ai-tools.txt</text></g>
+      <g clip-path="url(#t-c9)"><text x="72" y="353" fill="#701A3D">→</text><text x="94" y="353" fill="#B6A3AC">LangGraph · LangChain · Harness eng · MCP</text></g>
     </g>
 
     <!-- Blinking Terminal Prompt Cursor -->
@@ -149,32 +149,32 @@
 
     <!-- Right Column: Architecture Capability Cards -->
     <g class="t-card" style="animation-delay:0.36s">
-      <!-- Card 1: Frontend Architecture -->
+      <!-- Card 1: Full-Stack Architecture -->
       <g transform="translate(830 40)">
         <rect width="330" height="96" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="78" stroke="#C77B9B" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Frontend Architecture</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular &amp; TypeScript</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Component topology, signals &amp; reactive state</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Full-Stack Architecture</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · PostgreSQL</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Micro-frontends, signals &amp; enterprise APIs</text>
       </g>
 
-      <!-- Card 2: Intelligent Systems -->
+      <!-- Card 2: AI Engineering -->
       <g transform="translate(830 154)">
         <rect width="330" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="86" stroke="#701A3D" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">AI Research</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">AI Architecture</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Agent workflows, tool execution &amp; MCP</text>
-        <text class="sans" x="32" y="96" font-size="11" fill="#C77B9B">Evaluation telemetry &amp; human decisions</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">AI Engineering</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">AI Orchestration &amp; Tools</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">LangGraph, LangChain &amp; FastAPI pipelines</text>
+        <text class="sans" x="32" y="96" font-size="11" fill="#C77B9B">Harness engineering, evals &amp; MCP</text>
       </g>
 
-      <!-- Card 3: Enterprise Engineering -->
+      <!-- Card 3: Systems & Cloud -->
       <g transform="translate(830 276)">
         <rect width="330" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="86" stroke="#E5B5C7" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Enterprise Engineering</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">System Design</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">State management, HTTP interceptors &amp; APIs</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Systems &amp; Cloud</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">AI System Design</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">AWS databases, state, APIs &amp; reliability</text>
       </g>
     </g>
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="ai-title ai-desc">
-  <title id="ai-title">AI Systems Lab · Workflow Research</title>
-  <desc id="ai-desc">Conceptual Plan–Act–Reflect workflow, tool integration and evaluation feedback.</desc>
+  <title id="ai-title">AI Orchestration &amp; Harness Engineering</title>
+  <desc id="ai-desc">Plan–Act–Reflect AI orchestration workflow using LangGraph, LangChain, FastAPI, MCP tools, and harness evaluation guardrails.</desc>
   <defs>
     
     <linearGradient id="cyber-bg" x1="0" y1="0" x2="1" y2="1">
@@ -115,7 +115,7 @@
 
     <!-- Top Section Header -->
     <g class="ai-in" style="animation-delay: 0.1s;">
-      <text class="mono" x="56" y="38" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">PART 04 · AI SYSTEMS LAB</text>
+      <text class="mono" x="56" y="38" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">PART 04 · AI ORCHESTRATION &amp; HARNESS ENGINEERING</text>
       <text class="serif" x="56" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Plan–Act–Reflect Workflow</text>
       <line x1="56" y1="82" x2="1144" y2="82" stroke="#C77B9B" stroke-opacity=".25"/>
     </g>
@@ -127,8 +127,8 @@
         <rect width="288" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <rect x="18" y="18" width="68" height="22" rx="11" fill="#27101C" stroke="#C77B9B" stroke-opacity=".5"/>
         <text class="mono" x="52" y="33" font-size="10.5" font-weight="700" fill="#E5B5C7" text-anchor="middle">01 PLAN</text>
-        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Goal &amp; Strategy</text>
-        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Task decomposition &amp; context synthesis</text>
+        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Intent &amp; Context</text>
+        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Task decomposition, RAG &amp; state graph</text>
       </g>
 
       <!-- MOVING ARROW: Plan -> Act (Continuously Flowing Arrow & Chevron) -->
@@ -146,8 +146,8 @@
         <rect width="288" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <rect x="18" y="18" width="62" height="22" rx="11" fill="#451126" stroke="#E5B5C7" stroke-opacity=".6"/>
         <text class="mono" x="49" y="33" font-size="10.5" font-weight="700" fill="#F8F0F3" text-anchor="middle">02 ACT</text>
-        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Tool Execution</text>
-        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Model inference &amp; tool invocations</text>
+        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Orchestrate &amp; Tools</text>
+        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">LangGraph, LangChain, FastAPI &amp; MCP</text>
       </g>
 
       <!-- MOVING ARROW: Act -> Reflect (Continuously Flowing Arrow & Chevron) -->
@@ -165,7 +165,7 @@
         <rect width="288" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <rect x="18" y="18" width="86" height="22" rx="11" fill="#701A3D" stroke="#C77B9B" stroke-opacity=".5"/>
         <text class="mono" x="61" y="33" font-size="10.5" font-weight="700" fill="#E5B5C7" text-anchor="middle">03 REFLECT</text>
-        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Self-Evaluation</text>
+        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Harness &amp; Evals</text>
         <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Validation, guardrails &amp; error recovery</text>
       </g>
 
@@ -177,7 +177,7 @@
         <polygon points="212 205, 207 215, 217 215" fill="#C77B9B">
           <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
         </polygon>
-        <text class="mono" x="600" y="248" font-size="11" font-weight="600" fill="#B6A3AC" letter-spacing="1.2" text-anchor="middle">ADAPTIVE RE-PLANNING &amp; CONTINUOUS FEEDBACK LOOP</text>
+        <text class="mono" x="600" y="248" font-size="11" font-weight="600" fill="#B6A3AC" letter-spacing="1.2" text-anchor="middle">HARNESS ENGINEERING · EVALUATION &amp; FEEDBACK LOOP</text>
       </g>
     </g>
 

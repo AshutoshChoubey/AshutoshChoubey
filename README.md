@@ -3,7 +3,7 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./themes/main/assets/hero-architect-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./themes/main/assets/hero-architect-static.svg">
-  <img src="./themes/main/assets/hero-architect-podcast.svg" width="100%" alt="Ashutosh Kumar Choubey · Senior Software Engineer. Seated in a podcast studio.">
+  <img src="./themes/main/assets/hero-architect-podcast.svg" width="100%" alt="Ashutosh Kumar Choubey · AI Engineer · Full-Stack Software Engineer. Seated in a podcast studio.">
 </picture>
 </p>
 
@@ -17,34 +17,34 @@
 
 <h2><img src="./themes/main/assets/title-part01.svg" width="100%" alt="01 · Engineering Console"></h2>
 
-<p><img src="./themes/main/assets/terminal-system.svg" width="100%" alt="Engineering Console: shell profile, frontend systems, project references and AI research."></p>
+<p><img src="./themes/main/assets/terminal-system.svg" width="100%" alt="Engineering Console: AI engineer and full-stack profile covering Angular, Java, FastAPI, PostgreSQL, LangGraph, LangChain, and harness engineering."></p>
 
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./themes/main/assets/console-pair-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./themes/main/assets/console-pair-static.svg">
   <source media="(max-width: 900px)" srcset="./themes/main/assets/console-pair-mobile.svg">
-  <img src="./themes/main/assets/console-pair.svg" width="100%" alt="Ashutosh's engineering.ts. Focus areas include System design and Project architecture. Frontend stack includes Angular, TypeScript, RxJS, NgRx. Research includes AI orchestration. ASCII character portrait of Ashutosh Kumar Choubey seated, drawn with asterisks, hash signs, and other coding symbols.">
+  <img src="./themes/main/assets/console-pair.svg" width="100%" alt="Ashutosh's engineering.ts. Focus areas include AI system design and AI orchestration. Full-stack includes Angular, TypeScript, Java, FastAPI, PostgreSQL. AI stack includes LangGraph, LangChain, MCP. Building Harness engineering &amp; AI tool creation. ASCII character portrait of Ashutosh Kumar Choubey seated, drawn with asterisks, hash signs, and other coding symbols.">
 </picture>
 </p>
 
 <h2><img src="./themes/main/assets/title-part02.svg" width="100%" alt="02 · Engineering Systems &amp; Architecture"></h2>
 
-<p><img src="./themes/main/assets/architecture-leadership.svg" width="100%" alt="Frontend architecture and design systems, with a focus on Angular state, HTTP request flows and AI research."></p>
+<p><img src="./themes/main/assets/architecture-leadership.svg" width="100%" alt="AI systems and full-stack architecture across Angular, Java, FastAPI, PostgreSQL, AWS, LangGraph, LangChain, and AI orchestration tools."></p>
 
-<p><img src="./themes/main/assets/engineering-systems.svg" width="100%" alt="WorldGyan engineering systems: frontend architecture, enterprise integration, system design and performance."></p>
+<p><img src="./themes/main/assets/engineering-systems.svg" width="100%" alt="WorldGyan engineering systems: AI orchestration, full-stack engineering, AI system design, frontend architecture, and harness engineering."></p>
 
 <h2><img src="./themes/main/assets/title-part03.svg" width="100%" alt="03 · Core Technology"></h2>
 
-<img src="./themes/main/assets/technology-core.svg" width="100%" alt="Technology diagram covering Angular, TypeScript, RxJS, NgRx and supporting tools.">
+<img src="./themes/main/assets/technology-core.svg" width="100%" alt="Technology diagram covering LangGraph, LangChain, Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS.">
 
-Frontend architecture, Angular, TypeScript, RxJS and NgRx; enterprise UI engineering, component systems and automated testing.
+Full-stack software engineering and frontend architecture across Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS; enterprise UI systems, RxJS, NgRx, and automated testing.
 
-<h2><img src="./themes/main/assets/title-part04.svg" width="100%" alt="04 · AI Systems Lab &amp; Exploration"></h2>
+<h2><img src="./themes/main/assets/title-part04.svg" width="100%" alt="04 · AI Orchestration &amp; Harness Engineering"></h2>
 
-<img src="./themes/main/assets/ai-orchestration.svg" width="100%" alt="Research diagram of a Plan–Act–Reflect workflow, including tool integration and feedback.">
+<img src="./themes/main/assets/ai-orchestration.svg" width="100%" alt="Diagram of an AI orchestration and harness engineering Plan–Act–Reflect workflow using LangGraph, LangChain, FastAPI, MCP, and evaluation guardrails.">
 
-Researching how LLM applications use tools and retrieval, and where evaluation and human review fit in the workflow.
+AI system design, multi-agent orchestration, harness engineering, AI tool creation, MCP integrations, evaluation pipelines, and reliable human-in-the-loop workflows.
 
 <h2><img src="./themes/main/assets/title-part05.svg" width="100%" alt="05 · Selected Engineering Labs &amp; Projects"></h2>
 
@@ -79,10 +79,10 @@ Researching how LLM applications use tools and retrieval, and where evaluation a
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/583ee906d9e5/github-languages-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/d93cec50cc66/github-languages.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/f4d253faf63d/github-languages-mobile.svg">
-  <img src="./assets/rendered/7cdc1e76127d/github-languages.svg" width="100%" alt="Technology focus cycles through JavaScript (primary), TypeScript (primary), Angular (frontend), RxJS (reactive), Python (supporting), Agentic AI (exploring). Most emphasis goes to JavaScript and TypeScript. Slice size shows relative emphasis.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/f4889d6e4dcd/github-languages-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/3b8d03c15f60/github-languages.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/e17b9d0def12/github-languages-mobile.svg">
+  <img src="./assets/rendered/9ce41ffb85b5/github-languages.svg" width="100%" alt="Technology focus cycles through Agentic AI (ai engineer), Angular (frontend), TypeScript (full-stack), Java (backend), FastAPI (ai apis), PostgreSQL (database), AWS (cloud). Most emphasis goes to Agentic AI. Slice size shows relative emphasis.">
 </picture>
 </p>
 
@@ -126,49 +126,49 @@ Researching how LLM applications use tools and retrieval, and where evaluation a
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/18edc4f70f5f/hero-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/d1199b2335e5/hero.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/f09b6fcb0ac0/hero-mobile.svg">
-  <img src="./assets/rendered/69f2fd64ec0f/hero.svg" width="100%" alt="Ashutosh Kumar Choubey — Senior Software Engineer. Frontend Architecture · System Design · AI Orchestration. AI engineering and agentic systems are exploration interests.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/76e46604bbc9/hero-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/32cbdda48e93/hero.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/5bebac4c17d7/hero-mobile.svg">
+  <img src="./assets/rendered/06a5476a0a2a/hero.svg" width="100%" alt="Ashutosh Kumar Choubey — AI Engineer · Full-Stack Software Engineer. AI Orchestration · AI System Design · Frontend Architecture · Angular · Java. Building agentic AI orchestration tools and full-stack enterprise systems.">
 </picture>
 </p>
 
-**Ashutosh Kumar Choubey · Senior Software Engineer**<br>
-Frontend Architecture · System Design · AI Orchestration
+**Ashutosh Kumar Choubey · AI Engineer · Full-Stack Software Engineer**<br>
+AI Orchestration · AI System Design · Frontend Architecture · Angular · Java
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/cce821112ced/expertise-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/2b4b139111b8/expertise.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/81659348a649/expertise-mobile.svg">
-  <img src="./assets/rendered/7f2a31c730c5/expertise.svg" width="100%" alt="Engineering expertise: frontend architecture, enterprise engineering, system design, performance and scalability. Frontend Architecture: Components · design systems. Enterprise Engineering: Integration · quality. System Design: Boundaries · state · delivery. Performance &amp; Scalability: Rendering · modular delivery. Exploring AI Architecture, Agentic AI, AI Orchestration, LLM Integration, MCP, evaluations and human review.">
-</picture>
-</p>
-
-<p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/03bbd1e35f14/technology-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/023dea640ced/technology.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/801faa005b3a/technology-mobile.svg">
-  <img src="./assets/rendered/15777ba5c352/technology.svg" width="100%" alt="Core technologies: Angular, TypeScript, JavaScript, RxJS, NgRx. HTML5 · CSS3 / SCSS · Component Architecture. Supporting: Node.js / REST APIs, Jasmine / Jest, Git / CI/CD. Accessibility · Security · Automated Testing.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/2344865a4e16/expertise-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/96a00ff48981/expertise.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/5da504775268/expertise-mobile.svg">
+  <img src="./assets/rendered/e7153e933a03/expertise.svg" width="100%" alt="Engineering expertise: AI orchestration, full-stack software engineering, AI system design, and frontend architecture. AI &amp; Orchestration: LangGraph · LangChain · harnesses. Full-Stack Engineering: Angular · Java · FastAPI · PostgreSQL. AI System Design: Agents · tool creation · evals. Frontend Architecture: Design systems · scale · AWS. LangGraph, LangChain, FastAPI, PostgreSQL, AWS, MCP, harness engineering and AI tool creation.">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/9719c72acc87/ai-systems-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/827f07c90255/ai-systems.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/46820306bbac/ai-systems-mobile.svg">
-  <img src="./assets/rendered/44d04538265b/ai-systems.svg" width="100%" alt="Exploring and researching AI architecture, AI-powered applications, LLMs and agent orchestration. Conceptual research architecture, not a production deployment. AI architecture. Tool-using LLMs &amp; MCP. Agent orchestration. Evaluation &amp; human review. Exploring the next generation of intelligent software.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/92c0af4f9dfc/technology-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/de74e3fad4bd/technology.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/c36692a5e2d7/technology-mobile.svg">
+  <img src="./assets/rendered/c2753afd61d8/technology.svg" width="100%" alt="Core technologies: Angular, TypeScript, Java, FastAPI, PostgreSQL. RxJS · NgRx · HTML5 · CSS3 / SCSS · Micro-frontends. Supporting: LangGraph / LangChain, AWS &amp; Databases, Docker / CI/CD. Harness Engineering · AI Tool Creation · Automated Testing · Security.">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/56d69706f545/research-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/28a25a9d8999/research.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/06e407e1cc76/research-mobile.svg">
-  <img src="./assets/rendered/1532eadc2053/research.svg" width="100%" alt="WorldGyan: technical research and education across software engineering and intelligent systems. Published research in frontend system design and AI architecture, with practical Angular testing tutorials. Clickable resources are provided in the README.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/8ce261d00f45/ai-systems-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/39a3bca2b810/ai-systems.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/6d1d4cff2f37/ai-systems-mobile.svg">
+  <img src="./assets/rendered/5ae17841d00f/ai-systems.svg" width="100%" alt="AI orchestration, LangGraph, LangChain, harness engineering, AI tool creation, and evaluation workflows. AI orchestration and harness engineering workflow. AI orchestration tools. LangGraph &amp; LangChain workflows. Harness engineering &amp; evals. AI system design &amp; MCP. Building reliable AI-powered software.">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/4a3008c30e82/research-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/c2314385a6bc/research.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/952eab41fba9/research-mobile.svg">
+  <img src="./assets/rendered/2b6d198e3388/research.svg" width="100%" alt="WorldGyan: technical research and education across AI engineering, full-stack systems, and Angular. Published research in frontend system design and AI architecture, with practical Angular testing tutorials. Clickable resources are provided in the README.">
 </picture>
 </p>
 

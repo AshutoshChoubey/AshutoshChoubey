@@ -148,43 +148,43 @@
 
     <!-- 4 Core Engineering Pillar Cards -->
     <g class="eng-in" style="animation-delay: 0.25s;">
-      <!-- Card 1: Frontend Architecture (Top Left) -->
+      <!-- Card 1: AI Orchestration (Top Left) -->
       <g transform="translate(56 120)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">01 · ARCHITECTURE</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Frontend Architecture</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Components · design systems · reactive state</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">01 · ORCHESTRATION</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">AI Orchestration</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">LangGraph · LangChain · AI tool creation</text>
       </g>
 
-      <!-- Card 2: Enterprise Engineering (Top Right) -->
+      <!-- Card 2: Full-Stack Engineering (Top Right) -->
       <g transform="translate(784 120)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">02 · ENTERPRISE</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Enterprise Engineering</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Enterprise integration · REST APIs</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">02 · FULL-STACK</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Full-Stack Engineering</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Angular · Java · FastAPI · PostgreSQL</text>
       </g>
 
-      <!-- Card 3: System Design (Bottom Left) -->
+      <!-- Card 3: AI System Design (Bottom Left) -->
       <g transform="translate(56 242)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">03 · DESIGN</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">System Design</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">System Boundaries · State Isolation · Modular Architecture</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">03 · SYSTEM DESIGN</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">AI System Design</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Agent state · Boundaries · Reliable APIs</text>
       </g>
 
-      <!-- Card 4: Performance & Scalability (Bottom Right) -->
+      <!-- Card 4: Frontend Architecture (Bottom Right) -->
       <g transform="translate(784 242)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">04 · SCALABILITY</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Performance &amp; Scalability</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Change detection · rendering performance</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">04 · ARCHITECTURE</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Frontend Architecture</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Micro-frontends · Signals · Design systems</text>
       </g>
     </g>
 
-    <!-- Lower Section: Exploring AI Engineering -->
+    <!-- Lower Section: Core AI Capabilities -->
     <g class="eng-in" style="animation-delay: 0.4s;">
       <line x1="56" y1="364" x2="1144" y2="364" stroke="#C77B9B" stroke-opacity=".25"/>
-      <text class="sans" x="56" y="394" font-size="12" font-weight="700" letter-spacing="1" fill="#E5B5C7">EXPLORING / AI ENGINEERING &amp; ORCHESTRATION</text>
+      <text class="sans" x="56" y="394" font-size="12" font-weight="700" letter-spacing="1" fill="#E5B5C7">AI ENGINEERING / ORCHESTRATION &amp; HARNESS ENGINEERING</text>
       
       <!-- AI Architecture Card -->
       <g transform="translate(56 414)">
@@ -194,23 +194,23 @@
         <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">Context engineering · Retrieval · Model routing</text>
       </g>
 
-      <!-- Agentic AI Card -->
+      <!-- Harness Engineering Card -->
       <g transform="translate(428 414)">
         <rect width="344" height="74" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
         <circle cx="20" cy="26" r="3.5" fill="#C77B9B"/>
-        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">Agentic AI</text>
-        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">Autonomous tools · Reasoning · MCP contracts</text>
+        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">Harness Engineering</text>
+        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">Eval gates · Guardrails · Observability</text>
       </g>
 
-      <!-- AI Orchestration Card -->
+      <!-- AI Tool Creation Card -->
       <g transform="translate(800 414)">
         <rect width="344" height="74" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
         <circle cx="20" cy="26" r="3.5" fill="#E5B5C7"/>
-        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">AI Orchestration</text>
-        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">State machines · Multi-agent workflows · Evals</text>
+        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">AI Tool Creation</text>
+        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">LangGraph · LangChain · MCP contracts</text>
       </g>
 
-      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">LLM Integration · Model Context Protocol (MCP) · Automated Evaluations · Human Review</text>
+      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">FastAPI · Java · Angular · PostgreSQL · AWS · LangGraph · LangChain · MCP</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Corner Trace -->

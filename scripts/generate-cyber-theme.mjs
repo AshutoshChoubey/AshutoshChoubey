@@ -173,23 +173,23 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <text class="sans" x="22" y="28" font-size="18" font-weight="600" fill="#F8F0F3">${escXml(identity.headline)}</text>
       </g>
 
-      <text class="sans" x="56" y="252" font-size="20" font-weight="550" fill="#E5B5C7">${escXml(identity.specializations)}</text>
+      <text class="sans" x="56" y="252" font-size="15" font-weight="550" fill="#E5B5C7">${escXml(identity.specializations)}</text>
 
       <!-- Horizontal Divider -->
       <line x1="56" y1="288" x2="720" y2="288" stroke="#C77B9B" stroke-opacity=".25"/>
 
       <!-- Capability Highlights Metrics -->
       <g transform="translate(56 342)">
-        <text class="serif" font-size="34" font-weight="300" fill="#F8F0F3">Angular</text>
-        <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">REACTIVE ARCHITECTURE</text>
+        <text class="serif" font-size="31" font-weight="300" fill="#F8F0F3">LangGraph</text>
+        <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">AI ORCHESTRATION</text>
       </g>
-      <g transform="translate(290 342)">
-        <text class="serif" font-size="34" font-weight="300" fill="#F8F0F3">TypeScript</text>
-        <text class="sans" y="24" font-size="12" font-weight="600" fill="#C77B9B">STRICT TYPINGS</text>
+      <g transform="translate(278 342)">
+        <text class="serif" font-size="31" font-weight="300" fill="#F8F0F3">Angular · Java</text>
+        <text class="sans" y="24" font-size="12" font-weight="600" fill="#C77B9B">FULL-STACK SYSTEMS</text>
       </g>
-      <g transform="translate(510 342)">
-        <text class="serif" font-size="28" font-weight="300" fill="#F8F0F3">AI Orchestration</text>
-        <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">RESEARCH &amp; EXPLORATION</text>
+      <g transform="translate(518 342)">
+        <text class="serif" font-size="28" font-weight="300" fill="#F8F0F3">FastAPI · AWS</text>
+        <text class="sans" y="24" font-size="12" font-weight="600" fill="#E5B5C7">APIS &amp; POSTGRESQL</text>
       </g>
     </g>
 
@@ -259,10 +259,10 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
   <text class="mono" x="28" y="54" font-size="16" fill="#E5B5C7">~/ashutosh</text>
   <text class="sans" x="27" y="118" font-size="42" font-weight="760" fill="#F8F0F3">${escXml(identity.givenName)}</text>
   <text class="sans" x="27" y="163" font-size="39" font-weight="760" fill="#F8F0F3">${escXml(identity.familyName)}</text>
-  <text class="sans" x="28" y="215" font-size="22" font-weight="650" fill="#E5B5C7">${escXml(identity.headline)}</text>
-  <path d="M28 241H290M28 304H512" fill="none" stroke="#54253A"/>
-  <text class="sans" x="28" y="275" font-size="19" fill="#E5B5C7">Angular · TypeScript</text>
-  <text class="sans" x="28" y="332" font-size="17" fill="#E5B5C7">${escXml(identity.specializations)}</text>
+  <text class="sans" x="28" y="214" font-size="15.5" font-weight="650" fill="#E5B5C7">${escXml(identity.headline)}</text>
+  <path d="M28 241H320M28 304H512" fill="none" stroke="#54253A"/>
+  <text class="sans" x="28" y="275" font-size="17" fill="#E5B5C7">LangGraph · Angular · Java</text>
+  <text class="sans" x="270" y="332" font-size="11.5" text-anchor="middle" fill="#E5B5C7">${escXml(identity.specializations)}</text>
 </svg>
 `;
 
@@ -326,19 +326,19 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
 
       <!-- 02 focus.txt -->
       <g clip-path="url(#t-c2)"><text x="72" y="178" fill="#C77B9B">$</text><text x="94" y="178" fill="#F8F0F3">cat focus.txt</text></g>
-      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">${escXml(identity.specializations)}</text></g>
+      <g clip-path="url(#t-c3)"><text x="72" y="203" fill="#701A3D">→</text><text x="94" y="203" fill="#B6A3AC">AI Orchestration · AI System Design · Full-Stack</text></g>
 
       <!-- 03 platform.txt -->
-      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat platform.txt</text></g>
-      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">WorldGyan · Engineering research &amp; education</text></g>
+      <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat stack.txt</text></g>
+      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · FastAPI · PostgreSQL · AWS</text></g>
 
       <!-- 04 shipped -->
       <g clip-path="url(#t-c6)"><text x="72" y="278" fill="#C77B9B">$</text><text x="94" y="278" fill="#F8F0F3">ls ./labs</text></g>
       <g clip-path="url(#t-c7)"><text x="72" y="303" fill="#701A3D">→</text><text x="94" y="303" fill="#B6A3AC">angular-arch  rxjs-lab  ngrx-effects  typescript-types</text></g>
 
       <!-- 05 principle -->
-      <g clip-path="url(#t-c8)"><text x="72" y="328" fill="#C77B9B">$</text><text x="94" y="328" fill="#F8F0F3">cat research.txt</text></g>
-      <g clip-path="url(#t-c9)"><text x="72" y="353" fill="#701A3D">→</text><text x="94" y="353" fill="#B6A3AC">Tool-using LLMs · evaluation · human review</text></g>
+      <g clip-path="url(#t-c8)"><text x="72" y="328" fill="#C77B9B">$</text><text x="94" y="328" fill="#F8F0F3">cat ai-tools.txt</text></g>
+      <g clip-path="url(#t-c9)"><text x="72" y="353" fill="#701A3D">→</text><text x="94" y="353" fill="#B6A3AC">LangGraph · LangChain · Harness eng · MCP</text></g>
     </g>
 
     <!-- Blinking Terminal Prompt Cursor -->
@@ -348,32 +348,32 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
 
     <!-- Right Column: Architecture Capability Cards -->
     <g class="t-card" style="animation-delay:0.36s">
-      <!-- Card 1: Frontend Architecture -->
+      <!-- Card 1: Full-Stack Architecture -->
       <g transform="translate(830 40)">
         <rect width="330" height="96" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="78" stroke="#C77B9B" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Frontend Architecture</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular &amp; TypeScript</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Component topology, signals &amp; reactive state</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Full-Stack Architecture</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · PostgreSQL</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Micro-frontends, signals &amp; enterprise APIs</text>
       </g>
 
-      <!-- Card 2: Intelligent Systems -->
+      <!-- Card 2: AI Engineering -->
       <g transform="translate(830 154)">
         <rect width="330" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="86" stroke="#701A3D" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">AI Research</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">AI Architecture</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">Agent workflows, tool execution &amp; MCP</text>
-        <text class="sans" x="32" y="96" font-size="11" fill="#C77B9B">Evaluation telemetry &amp; human decisions</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">AI Engineering</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">AI Orchestration &amp; Tools</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">LangGraph, LangChain &amp; FastAPI pipelines</text>
+        <text class="sans" x="32" y="96" font-size="11" fill="#C77B9B">Harness engineering, evals &amp; MCP</text>
       </g>
 
-      <!-- Card 3: Enterprise Engineering -->
+      <!-- Card 3: Systems & Cloud -->
       <g transform="translate(830 276)">
         <rect width="330" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="86" stroke="#E5B5C7" stroke-width="3" stroke-linecap="round"/>
-        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Enterprise Engineering</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">System Design</text>
-        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">State management, HTTP interceptors &amp; APIs</text>
+        <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Systems &amp; Cloud</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">AI System Design</text>
+        <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">AWS databases, state, APIs &amp; reliability</text>
       </g>
     </g>
 
@@ -465,43 +465,43 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
 
     <!-- 4 Core Engineering Pillar Cards -->
     <g class="eng-in" style="animation-delay: 0.25s;">
-      <!-- Card 1: Frontend Architecture (Top Left) -->
+      <!-- Card 1: AI Orchestration (Top Left) -->
       <g transform="translate(56 120)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">01 · ARCHITECTURE</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Frontend Architecture</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Components · design systems · reactive state</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">01 · ORCHESTRATION</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">AI Orchestration</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">LangGraph · LangChain · AI tool creation</text>
       </g>
 
-      <!-- Card 2: Enterprise Engineering (Top Right) -->
+      <!-- Card 2: Full-Stack Engineering (Top Right) -->
       <g transform="translate(784 120)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">02 · ENTERPRISE</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Enterprise Engineering</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Enterprise integration · REST APIs</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">02 · FULL-STACK</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Full-Stack Engineering</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Angular · Java · FastAPI · PostgreSQL</text>
       </g>
 
-      <!-- Card 3: System Design (Bottom Left) -->
+      <!-- Card 3: AI System Design (Bottom Left) -->
       <g transform="translate(56 242)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">03 · DESIGN</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">System Design</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">System Boundaries · State Isolation · Modular Architecture</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#E5B5C7">03 · SYSTEM DESIGN</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">AI System Design</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Agent state · Boundaries · Reliable APIs</text>
       </g>
 
-      <!-- Card 4: Performance & Scalability (Bottom Right) -->
+      <!-- Card 4: Frontend Architecture (Bottom Right) -->
       <g transform="translate(784 242)">
         <rect width="360" height="92" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
-        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">04 · SCALABILITY</text>
-        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Performance &amp; Scalability</text>
-        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Change detection · rendering performance</text>
+        <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#C77B9B">04 · ARCHITECTURE</text>
+        <text class="sans" x="20" y="54" font-size="19" font-weight="700" fill="#F8F0F3">Frontend Architecture</text>
+        <text class="sans" x="20" y="76" font-size="13" fill="#B6A3AC">Micro-frontends · Signals · Design systems</text>
       </g>
     </g>
 
-    <!-- Lower Section: Exploring AI Engineering -->
+    <!-- Lower Section: Core AI Capabilities -->
     <g class="eng-in" style="animation-delay: 0.4s;">
       <line x1="56" y1="364" x2="1144" y2="364" stroke="#C77B9B" stroke-opacity=".25"/>
-      <text class="sans" x="56" y="394" font-size="12" font-weight="700" letter-spacing="1" fill="#E5B5C7">EXPLORING / AI ENGINEERING &amp; ORCHESTRATION</text>
+      <text class="sans" x="56" y="394" font-size="12" font-weight="700" letter-spacing="1" fill="#E5B5C7">AI ENGINEERING / ORCHESTRATION &amp; HARNESS ENGINEERING</text>
       
       <!-- AI Architecture Card -->
       <g transform="translate(56 414)">
@@ -511,23 +511,23 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">Context engineering · Retrieval · Model routing</text>
       </g>
 
-      <!-- Agentic AI Card -->
+      <!-- Harness Engineering Card -->
       <g transform="translate(428 414)">
         <rect width="344" height="74" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
         <circle cx="20" cy="26" r="3.5" fill="#C77B9B"/>
-        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">Agentic AI</text>
-        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">Autonomous tools · Reasoning · MCP contracts</text>
+        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">Harness Engineering</text>
+        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">Eval gates · Guardrails · Observability</text>
       </g>
 
-      <!-- AI Orchestration Card -->
+      <!-- AI Tool Creation Card -->
       <g transform="translate(800 414)">
         <rect width="344" height="74" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
         <circle cx="20" cy="26" r="3.5" fill="#E5B5C7"/>
-        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">AI Orchestration</text>
-        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">State machines · Multi-agent workflows · Evals</text>
+        <text class="sans" x="34" y="30" font-size="16" font-weight="700" fill="#F8F0F3">AI Tool Creation</text>
+        <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">LangGraph · LangChain · MCP contracts</text>
       </g>
 
-      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">LLM Integration · Model Context Protocol (MCP) · Automated Evaluations · Human Review</text>
+      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">FastAPI · Java · Angular · PostgreSQL · AWS · LangGraph · LangChain · MCP</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Corner Trace -->
@@ -540,7 +540,7 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
   // 3B. ARCHITECTURE LEADERSHIP & STANDING PORTRAIT SVG
   const architectureLeadershipSvg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="ldr-t ldr-d">
-  <title id="ldr-t">Ashutosh Kumar Choubey — Frontend Architecture &amp; Design Systems</title>
+  <title id="ldr-t">Ashutosh Kumar Choubey — AI Systems &amp; Full-Stack Architecture</title>
   <desc id="ldr-d">Ashutosh Kumar Choubey, ${escXml(architectureLeadership.role)} and ${escXml(architectureLeadership.specialization)}. ${escXml(worldgyan.role)}. ${escXml(worldgyan.tagline)}.</desc>
   <defs>
     ${commonDefs}
@@ -593,47 +593,47 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <circle cx="16" cy="16" r="4.5" fill="#E5B5C7" filter="url(#cyber-glow)">
           <animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/>
         </circle>
-        <text class="mono" x="32" y="20.5" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">FRONTEND SYSTEMS &amp; DESIGN</text>
+        <text class="mono" x="32" y="20.5" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">AI SYSTEMS &amp; FULL-STACK</text>
       </g>
 
       <!-- Headline -->
-      <text class="serif" x="56" y="112" font-size="34" font-weight="300" letter-spacing="-0.8" fill="#F8F0F3">${escXml(architectureLeadership.role)} <tspan font-style="italic" fill="url(#ldr-sheen)">and ${escXml(architectureLeadership.specialization)}</tspan></text>
+      <text class="serif" x="56" y="112" font-size="31" font-weight="300" letter-spacing="-0.6" fill="#F8F0F3">${escXml(architectureLeadership.role)} <tspan font-style="italic" fill="url(#ldr-sheen)">and ${escXml(architectureLeadership.specialization)}</tspan></text>
       <text class="sans" x="56" y="142" font-size="14.5" font-weight="500" fill="#E5B5C7">${escXml(worldgyan.role)} <tspan fill="#B6A3AC">· ${escXml(worldgyan.tagline)}</tspan></text>
       
       <!-- Subtle Obsidian Divider -->
       <line x1="56" y1="164" x2="810" y2="164" stroke="#C77B9B" stroke-opacity=".25"/>
 
       <!-- Three Core Pillars -->
-      <!-- Pillar 1: Enterprise Frontend Systems -->
+      <!-- Pillar 1: Full-Stack Angular, Java & PostgreSQL -->
       <g transform="translate(56 182)">
         <rect width="754" height="76" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <g transform="translate(20 18)">
           <circle cx="10" cy="10" r="10" fill="#27101C" stroke="#E5B5C7" stroke-width="1.2"/>
           <text class="mono" x="10" y="14" font-size="10.5" font-weight="700" text-anchor="middle" fill="#E5B5C7">01</text>
-          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">Performance-Focused Angular Architecture</text>
-          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">Angular Signals for derived UI state, RxJS for asynchronous data flows.</text>
+          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">Full-Stack Angular, Java &amp; PostgreSQL</text>
+          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">Frontend architecture (Signals, RxJS, NgRx) paired with Java, FastAPI &amp; PostgreSQL APIs.</text>
         </g>
       </g>
 
-      <!-- Pillar 2: High-Reliability Architecture -->
+      <!-- Pillar 2: AI Orchestration & Tool Creation -->
       <g transform="translate(56 270)">
         <rect width="754" height="76" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <g transform="translate(20 18)">
           <circle cx="10" cy="10" r="10" fill="#27101C" stroke="#C77B9B" stroke-width="1.2"/>
           <text class="mono" x="10" y="14" font-size="10.5" font-weight="700" text-anchor="middle" fill="#C77B9B">02</text>
-          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">HTTP Interceptors &amp; Request Coordination</text>
-          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">Token refresh coordination, request handling and cache strategies.</text>
+          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">AI Orchestration &amp; Tool Creation</text>
+          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">LangGraph &amp; LangChain agent graphs, MCP contracts, and custom AI orchestration tools.</text>
         </g>
       </g>
 
-      <!-- Pillar 3: Agentic AI Orchestration -->
+      <!-- Pillar 3: Harness Engineering & AI System Design -->
       <g transform="translate(56 358)">
         <rect width="754" height="76" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/>
         <g transform="translate(20 18)">
           <circle cx="10" cy="10" r="10" fill="#27101C" stroke="#E5B5C7" stroke-width="1.2"/>
           <text class="mono" x="10" y="14" font-size="10.5" font-weight="700" text-anchor="middle" fill="#E5B5C7">03</text>
-          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">AI Workflow Research</text>
-          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">Model Context Protocol (MCP), dynamic tool routing, evaluation gates &amp; Plan-Act-Reflect cycles.</text>
+          <text class="sans" x="30" y="14" font-size="15.5" font-weight="700" fill="#F8F0F3">Harness Engineering &amp; AI System Design</text>
+          <text class="sans" x="30" y="34" font-size="12.5" fill="#B6A3AC">Automated evaluation gates, guardrails, observability &amp; resilient AWS-backed systems.</text>
         </g>
       </g>
 
@@ -642,26 +642,26 @@ export async function generateCyberTheme(root, { identity, architectureLeadershi
         <!-- Metric 1 -->
         <g transform="translate(0 0)">
           <rect width="180" height="54" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
-          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#E5B5C7">STATE MANAGEMENT</text>
-          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">Angular Signals</text>
+          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#E5B5C7">AI STACK</text>
+          <text class="sans" x="16" y="42" font-size="12.5" font-weight="700" fill="#F8F0F3">LangGraph · LangChain</text>
         </g>
         <!-- Metric 2 -->
         <g transform="translate(191 0)">
           <rect width="180" height="54" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
-          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#C77B9B">PERFORMANCE</text>
-          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">Change Detection</text>
+          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#C77B9B">FULL-STACK</text>
+          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">Angular · Java</text>
         </g>
         <!-- Metric 3 -->
         <g transform="translate(382 0)">
           <rect width="180" height="54" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
-          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#E5B5C7">ORCHESTRATION</text>
-          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">Multi-Agent Loops</text>
+          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#E5B5C7">APIS &amp; DATA</text>
+          <text class="sans" x="16" y="42" font-size="12.5" font-weight="700" fill="#F8F0F3">FastAPI · PostgreSQL</text>
         </g>
         <!-- Metric 4 -->
         <g transform="translate(573 0)">
           <rect width="181" height="54" rx="10" fill="#10070C" stroke="#C77B9B" stroke-opacity=".25"/>
-          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#C77B9B">PLATFORM</text>
-          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">WorldGyan Research</text>
+          <text class="mono" x="16" y="24" font-size="10.5" font-weight="700" fill="#C77B9B">CLOUD</text>
+          <text class="sans" x="16" y="42" font-size="13" font-weight="700" fill="#F8F0F3">AWS Databases</text>
         </g>
       </g>
     </g>
@@ -1182,8 +1182,8 @@ ${researchCards}
   // 9. CORE TECHNOLOGY WITH CONTINUOUS FLOWING WAVES & OBSIDIAN PALETTE
   const technologyCoreSvg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="tech-title tech-desc">
-  <title id="tech-title">Core Technology: Angular, TypeScript, RxJS, and NgRx.</title>
-  <desc id="tech-desc">Core engineering stack: modern frontend architecture, reactive streaming, and state management.</desc>
+  <title id="tech-title">Core Technology: AI Orchestration, Angular, Java, FastAPI, PostgreSQL &amp; AWS.</title>
+  <desc id="tech-desc">Core engineering stack: AI orchestration, LangGraph, LangChain, Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS.</desc>
   <defs>
     ${commonDefs}
     <clipPath id="tech-clip"><rect width="1200" height="340" rx="18"/></clipPath>
@@ -1242,42 +1242,42 @@ ${researchCards}
 
     <!-- 4 Clean Core Pillar Cards in Obsidian Theme -->
     <g class="tech-in" style="animation-delay: 0.25s;">
-      <!-- Card 1: Angular -->
+      <!-- Card 1: AI & Agents -->
       <g transform="translate(56 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">Angular</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Signals &amp; Component Topology</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Modular application architecture</text>
+        <text class="serif" x="22" y="48" font-size="25" font-weight="300" fill="#F8F0F3">AI &amp; Agents</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">LangGraph · LangChain</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Orchestration &amp; harness eng</text>
       </g>
 
-      <!-- Card 2: TypeScript -->
+      <!-- Card 2: Angular -->
       <g transform="translate(330 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">TypeScript</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">Type Systems &amp; Generics</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Strict compile-time correctness</text>
+        <text class="serif" x="22" y="48" font-size="25" font-weight="300" fill="#F8F0F3">Angular</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">Signals &amp; Architecture</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">TypeScript, RxJS &amp; NgRx systems</text>
       </g>
 
-      <!-- Card 3: RxJS -->
+      <!-- Card 3: Java & FastAPI -->
       <g transform="translate(604 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">RxJS</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Reactive Streams</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Declarative asynchronous pipelines</text>
+        <text class="serif" x="22" y="48" font-size="24" font-weight="300" fill="#F8F0F3">Java &amp; FastAPI</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Backend &amp; AI APIs</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Scalable services &amp; tool contracts</text>
       </g>
 
-      <!-- Card 4: NgRx -->
+      <!-- Card 4: Data & Cloud -->
       <g transform="translate(878 112)">
         <rect width="266" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">NgRx</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">State Management</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Predictable unidirectional flow</text>
+        <text class="serif" x="22" y="48" font-size="25" font-weight="300" fill="#F8F0F3">Data &amp; Cloud</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">PostgreSQL · AWS</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Cloud databases &amp; delivery scale</text>
       </g>
     </g>
 
     <!-- Clean, Quiet Supporting Line -->
     <g class="tech-in" style="animation-delay: 0.4s;">
-      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> HTML5 · CSS3 / SCSS · Node.js · REST APIs · Jasmine / Jest · Git CI/CD</text>
+      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> AI Tool Creation · MCP · Micro-frontends · Node.js · Docker · CI/CD · Testing</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Radiant Corner Trace -->
@@ -1290,8 +1290,8 @@ ${researchCards}
   // 10. AI ARCHITECTURE & ORCHESTRATION WITH OBSIDIAN PALETTE & FLOWING FEEDBACK LOOP
   const aiOrchestrationSvg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="ai-title ai-desc">
-  <title id="ai-title">AI Systems Lab · Workflow Research</title>
-  <desc id="ai-desc">Conceptual Plan–Act–Reflect workflow, tool integration and evaluation feedback.</desc>
+  <title id="ai-title">AI Orchestration &amp; Harness Engineering</title>
+  <desc id="ai-desc">Plan–Act–Reflect AI orchestration workflow using LangGraph, LangChain, FastAPI, MCP tools, and harness evaluation guardrails.</desc>
   <defs>
     ${commonDefs}
     <clipPath id="ai-clip"><rect width="1200" height="290" rx="18"/></clipPath>
@@ -1335,7 +1335,7 @@ ${researchCards}
 
     <!-- Top Section Header -->
     <g class="ai-in" style="animation-delay: 0.1s;">
-      <text class="mono" x="56" y="38" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">PART 04 · AI SYSTEMS LAB</text>
+      <text class="mono" x="56" y="38" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E5B5C7">PART 04 · AI ORCHESTRATION &amp; HARNESS ENGINEERING</text>
       <text class="serif" x="56" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Plan–Act–Reflect Workflow</text>
       <line x1="56" y1="82" x2="1144" y2="82" stroke="#C77B9B" stroke-opacity=".25"/>
     </g>
@@ -1347,8 +1347,8 @@ ${researchCards}
         <rect width="288" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <rect x="18" y="18" width="68" height="22" rx="11" fill="#27101C" stroke="#C77B9B" stroke-opacity=".5"/>
         <text class="mono" x="52" y="33" font-size="10.5" font-weight="700" fill="#E5B5C7" text-anchor="middle">01 PLAN</text>
-        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Goal &amp; Strategy</text>
-        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Task decomposition &amp; context synthesis</text>
+        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Intent &amp; Context</text>
+        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Task decomposition, RAG &amp; state graph</text>
       </g>
 
       <!-- MOVING ARROW: Plan -> Act (Continuously Flowing Arrow & Chevron) -->
@@ -1366,8 +1366,8 @@ ${researchCards}
         <rect width="288" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <rect x="18" y="18" width="62" height="22" rx="11" fill="#451126" stroke="#E5B5C7" stroke-opacity=".6"/>
         <text class="mono" x="49" y="33" font-size="10.5" font-weight="700" fill="#F8F0F3" text-anchor="middle">02 ACT</text>
-        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Tool Execution</text>
-        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Model inference &amp; tool invocations</text>
+        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Orchestrate &amp; Tools</text>
+        <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">LangGraph, LangChain, FastAPI &amp; MCP</text>
       </g>
 
       <!-- MOVING ARROW: Act -> Reflect (Continuously Flowing Arrow & Chevron) -->
@@ -1385,7 +1385,7 @@ ${researchCards}
         <rect width="288" height="104" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35" stroke-width="1.2"/>
         <rect x="18" y="18" width="86" height="22" rx="11" fill="#701A3D" stroke="#C77B9B" stroke-opacity=".5"/>
         <text class="mono" x="61" y="33" font-size="10.5" font-weight="700" fill="#E5B5C7" text-anchor="middle">03 REFLECT</text>
-        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Self-Evaluation</text>
+        <text class="serif" x="18" y="66" font-size="22" font-weight="300" fill="#F8F0F3">Harness &amp; Evals</text>
         <text class="sans" x="18" y="88" font-size="12" fill="#B6A3AC">Validation, guardrails &amp; error recovery</text>
       </g>
 
@@ -1397,7 +1397,7 @@ ${researchCards}
         <polygon points="212 205, 207 215, 217 215" fill="#C77B9B">
           <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
         </polygon>
-        <text class="mono" x="600" y="248" font-size="11" font-weight="600" fill="#B6A3AC" letter-spacing="1.2" text-anchor="middle">ADAPTIVE RE-PLANNING &amp; CONTINUOUS FEEDBACK LOOP</text>
+        <text class="mono" x="600" y="248" font-size="11" font-weight="600" fill="#B6A3AC" letter-spacing="1.2" text-anchor="middle">HARNESS ENGINEERING · EVALUATION &amp; FEEDBACK LOOP</text>
       </g>
     </g>
 
@@ -1469,12 +1469,12 @@ ${researchCards}
 
   // 8 Part Title SVGs
   add('title-part01', generatePartTitleSvg('part01', 'PART 01', 'ENGINEERING CONSOLE', 'Inside the', 'console.', 'Profile · focus · labs'));
-  add('title-part02', generatePartTitleSvg('part02', 'PART 02', 'ENGINEERING SYSTEMS', 'Architecture &', 'design systems.', 'Components · integration · scale'));
-  add('title-part03', generatePartTitleSvg('part03', 'PART 03', 'CORE TECHNOLOGY', 'The frontend', 'stack.', 'Angular · TypeScript · RxJS · NgRx'));
-  add('title-part04', generatePartTitleSvg('part04', 'PART 04', 'AI SYSTEMS LAB', 'Workflow', 'exploration.', 'Tools · evaluation · human review'));
+  add('title-part02', generatePartTitleSvg('part02', 'PART 02', 'ENGINEERING SYSTEMS', 'AI systems &', 'architecture.', 'Orchestration · full-stack · scale'));
+  add('title-part03', generatePartTitleSvg('part03', 'PART 03', 'CORE TECHNOLOGY', 'The full-stack', '& AI stack.', 'Angular · Java · FastAPI · LangGraph'));
+  add('title-part04', generatePartTitleSvg('part04', 'PART 04', 'AI ORCHESTRATION', 'Harness &', 'agentic AI.', 'LangGraph · LangChain · AI tools'));
   add('title-part05', generatePartTitleSvg('part05', 'PART 05', 'SELECTED ENGINEERING PROJECTS', 'Labs &', 'references.', 'Public source and examples'));
   add('title-part06', generatePartTitleSvg('part06', 'PART 06', 'ENGINEERING ACTIVITY', 'Building in', 'public.', 'GitHub contributions · technology focus', {ambientMotion:false}));
-  add('title-part07', generatePartTitleSvg('part07', 'PART 07', 'RESEARCH & WRITING', 'Engineering,', 'shared.', 'Frontend systems · AI engineering'));
+  add('title-part07', generatePartTitleSvg('part07', 'PART 07', 'RESEARCH & WRITING', 'Engineering,', 'shared.', 'AI systems · full-stack · Angular'));
   add('title-part08', generatePartTitleSvg('part08', 'PART 08', 'CONNECT & COLLABORATE', 'Find me', 'online.', 'WorldGyan and social links'));
 
   // Telemetry & Connect Obsidian Assets

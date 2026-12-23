@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="tech-title tech-desc">
-  <title id="tech-title">Core Technology: Angular, TypeScript, RxJS, and NgRx.</title>
-  <desc id="tech-desc">Core engineering stack: modern frontend architecture, reactive streaming, and state management.</desc>
+  <title id="tech-title">Core Technology: AI Orchestration, Angular, Java, FastAPI, PostgreSQL &amp; AWS.</title>
+  <desc id="tech-desc">Core engineering stack: AI orchestration, LangGraph, LangChain, Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS.</desc>
   <defs>
     
     <linearGradient id="cyber-bg" x1="0" y1="0" x2="1" y2="1">
@@ -130,42 +130,42 @@
 
     <!-- 4 Clean Core Pillar Cards in Obsidian Theme -->
     <g class="tech-in" style="animation-delay: 0.25s;">
-      <!-- Card 1: Angular -->
+      <!-- Card 1: AI & Agents -->
       <g transform="translate(56 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">Angular</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Signals &amp; Component Topology</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Modular application architecture</text>
+        <text class="serif" x="22" y="48" font-size="25" font-weight="300" fill="#F8F0F3">AI &amp; Agents</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">LangGraph · LangChain</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Orchestration &amp; harness eng</text>
       </g>
 
-      <!-- Card 2: TypeScript -->
+      <!-- Card 2: Angular -->
       <g transform="translate(330 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">TypeScript</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">Type Systems &amp; Generics</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Strict compile-time correctness</text>
+        <text class="serif" x="22" y="48" font-size="25" font-weight="300" fill="#F8F0F3">Angular</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">Signals &amp; Architecture</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">TypeScript, RxJS &amp; NgRx systems</text>
       </g>
 
-      <!-- Card 3: RxJS -->
+      <!-- Card 3: Java & FastAPI -->
       <g transform="translate(604 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">RxJS</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Reactive Streams</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Declarative asynchronous pipelines</text>
+        <text class="serif" x="22" y="48" font-size="24" font-weight="300" fill="#F8F0F3">Java &amp; FastAPI</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">Backend &amp; AI APIs</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Scalable services &amp; tool contracts</text>
       </g>
 
-      <!-- Card 4: NgRx -->
+      <!-- Card 4: Data & Cloud -->
       <g transform="translate(878 112)">
         <rect width="266" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="26" font-weight="300" fill="#F8F0F3">NgRx</text>
-        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">State Management</text>
-        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Predictable unidirectional flow</text>
+        <text class="serif" x="22" y="48" font-size="25" font-weight="300" fill="#F8F0F3">Data &amp; Cloud</text>
+        <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#C77B9B">PostgreSQL · AWS</text>
+        <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Cloud databases &amp; delivery scale</text>
       </g>
     </g>
 
     <!-- Clean, Quiet Supporting Line -->
     <g class="tech-in" style="animation-delay: 0.4s;">
-      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> HTML5 · CSS3 / SCSS · Node.js · REST APIs · Jasmine / Jest · Git CI/CD</text>
+      <text class="mono" x="56" y="286" font-size="12" fill="#B6A3AC"><tspan fill="#E5B5C7" font-weight="600">Supporting ›</tspan> AI Tool Creation · MCP · Micro-frontends · Node.js · Docker · CI/CD · Testing</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Radiant Corner Trace -->

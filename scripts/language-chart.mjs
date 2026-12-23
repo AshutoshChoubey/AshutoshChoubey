@@ -199,8 +199,8 @@ export function buildTechnologyFocus(areas) {
   const description = `Technology focus cycles through ${scope}. Most emphasis goes to ${primary.join(' and ')}. Slice size shows relative emphasis.`;
   return chartVariants({ slices, description }, {
     title: 'Technology focus',
-    subtitle: 'Frontend engineering, supporting tools, and AI exploration',
-    mobileSubtitle: 'Frontend engineering and AI exploration',
+    subtitle: 'AI orchestration, full-stack engineering, and cloud systems',
+    mobileSubtitle: 'AI orchestration and full-stack stack',
     centerTitle: showPrimary ? centerLabel : areas.length,
     centerCaption: showPrimary ? 'primary focus' : 'focus areas',
     footer: 'Slice size reflects relative emphasis',

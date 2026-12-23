@@ -4,7 +4,7 @@ Reviewed 16 October 2026 (Asia/Kolkata). All findings below come from public pag
 
 ## Positioning decision
 
-Use **Senior Software Engineer** as the professional headline, followed by **Frontend Architecture · System Design**. The [professional portfolio](https://me.worldgyan.com/) gives the current employment title as Senior Software Engineer & Frontend Lead at GlobalLogic. Its main heading describes a Lead Frontend Developer. [LinkedIn](https://www.linkedin.com/in/ashutosh-kumar-choubey) describes frontend architecture and Angular leadership, while the [WorldGyan homepage](https://worldgyan.com/) uses Principal Frontend Engineer and Systems Architect in its founder biography. These are different kinds of descriptions; the latter is not sufficient evidence of an employer-assigned principal or architect title.
+Use **Senior Software Engineer** as the professional headline, followed by **Frontend Architecture · System Design**. The [professional portfolio](https://me.worldgyan.com/) gives the current employment title as Senior Software Engineer & Frontend Lead at Hitachi Digital. Its main heading describes a Lead Frontend Developer. [LinkedIn](https://www.linkedin.com/in/ashutosh-kumar-choubey) describes frontend architecture and Angular leadership, while the [WorldGyan homepage](https://worldgyan.com/) uses Principal Frontend Engineer and Systems Architect in its founder biography. These are different kinds of descriptions; the latter is not sufficient evidence of an employer-assigned principal or architect title.
 
 Headline alternatives, in recommended order:
 
@@ -20,20 +20,20 @@ The public portfolio and current LinkedIn summary both state 9+ years. The portf
 
 | Organization | Publicly stated period | Publicly stated role |
 | --- | --- | --- |
-| GlobalLogic India Pvt. Ltd. | January 2022–present | Senior Software Engineer & Frontend Lead |
+| Hitachi Digital India Pvt. Ltd. | January 2022–present | Senior Software Engineer & Frontend Lead |
 | Codeclouds IT Solution Pvt. Ltd. | September 2019–December 2021 | Sr. Software Developer (Team Lead) |
 | Navigators Software Pvt. Ltd. | May–September 2019 | Angular Developer |
 | Phoenix Software Solutions | October 2018–May 2019 | Senior Software Developer |
 | NetTantra Technology Pvt. Ltd. | March–October 2018 | Application Developer |
 | NTCS (India) Pvt. Ltd. | May 2017–March 2018 | Software Engineer |
 
-Source: [public professional portfolio](https://me.worldgyan.com/). LinkedIn exposes GlobalLogic publicly, but masks detailed employment title and tenure behind sign-in. The portfolio describes Google and Ericsson as clients of GlobalLogic; this does **not** establish direct Google employment. Avoid employer/client names in the compact README unless needed.
+Source: [public professional portfolio](https://me.worldgyan.com/). LinkedIn exposes Hitachi Digital publicly, but masks detailed employment title and tenure behind sign-in. The portfolio describes Google and Ericsson as clients of Hitachi Digital; this does **not** establish direct Google employment. Avoid employer/client names in the compact README unless needed.
 
 Qualitative responsibilities support frontend architecture, enterprise component libraries, micro-frontends, RxJS/NgRx state management, testing, code review, mentoring, performance work and API integration. Angular, TypeScript, JavaScript, HTML/CSS/SCSS, RxJS and NgRx should dominate. Node.js, REST integration, CI/CD, Docker and Kubernetes are supporting experience. The portfolio also lists accessibility, SSR, Jest/Jasmine and Robot Framework. These are self-reported professional capabilities; implementation quality is assessed separately in the repository audit.
 
 Numerical claims about test coverage, team size, delivery performance, support reduction and audience reach are self-reported and lack independently inspected measurement evidence. Omit them from the public profile. Do not describe enterprise client code as public evidence or reproduce it.
 
-Education is listed as B.Tech in Electrical & Electronics Engineering, NIST, 2013–2017. Certification evidence is mixed: [Credly’s public AWS badge](https://www.credly.com/badges/c3bfe5db-65ef-418c-a0a2-237a7fabefae) names Ashutosh Kumar Choubey and the AWS Solutions Architect Associate credential. LinkedIn lists its September 2025 issue and September 2028 expiry. The public GlobalLogic certificate viewer validates the linked credential and July 2026–July 2029 dates, while LinkedIn names it AI Professional — Data Science. This does not establish production agentic AI experience. The portfolio and LinkedIn give different years for the same Udemy Angular certificate; its issuer page returned 403. Omit certification details from the concise README.
+Education is listed as B.Tech in Electrical & Electronics Engineering, NIST, 2013–2017. Certification evidence is mixed: [Credly’s public AWS badge](https://www.credly.com/badges/c3bfe5db-65ef-418c-a0a2-237a7fabefae) names Ashutosh Kumar Choubey and the AWS Solutions Architect Associate credential. LinkedIn lists its September 2025 issue and September 2028 expiry. The public Hitachi Digital certificate viewer validates the linked credential and July 2026–July 2029 dates, while LinkedIn names it AI Professional — Data Science. This does not establish production agentic AI experience. The portfolio and LinkedIn give different years for the same Udemy Angular certificate; its issuer page returned 403. Omit certification details from the concise README.
 
 ## Evidence classifications
 

@@ -8,24 +8,24 @@ const quote = value => `'${value.replaceAll("'", "\\'")}'`;
 function terminalContent(config) {
   const { primary } = config.technology;
   const ui = primary.filter(name => ['Angular', 'TypeScript'].includes(name));
-  const state = primary.filter(name => ['RxJS', 'NgRx'].includes(name));
-  return { ...config.engineeringTerminal, ui, state };
+  const backend = primary.filter(name => ['Java', 'FastAPI', 'PostgreSQL'].includes(name));
+  return { ...config.engineeringTerminal, ui, backend, ai: ['LangGraph', 'LangChain', 'MCP'] };
 }
 
 export function terminalAlt(config) {
-  const { focus, ui, state, research } = terminalContent(config);
-  return `Ashutosh's engineering.ts. Focus areas include ${focus.join(' and ')}. Frontend stack includes ${[...ui, ...state].join(', ')}. Research includes ${research}.`;
+  const { focus, ui, backend, ai, research } = terminalContent(config);
+  return `Ashutosh's engineering.ts. Focus areas include ${focus.join(' and ')}. Full-stack includes ${[...ui, ...backend].join(', ')}. AI stack includes ${ai.join(', ')}. Building ${research}.`;
 }
 
-function codeLines({ focus, ui, state, research }) {
+function codeLines({ focus, ui, backend, ai, research }) {
   return [
     [['const', accent], [' engineering = {', foreground]],
-    [['  focus: [', foreground]],
-    ...focus.map(area => [['    ', foreground], [quote(area.toLowerCase()), ink], [',', foreground]]),
-    [['  ],', foreground]],
+    [['  focus: [', foreground], [focus.map(area => quote(area.toLowerCase())).join(', '), ink], ['],', foreground]],
     [['  ui: [', foreground], [ui.map(quote).join(', '), ink], ['],', foreground]],
-    [['  state: [', foreground], [state.map(quote).join(', '), ink], ['],', foreground]],
-    [['  research: ', foreground], [quote(research), ink], [',', foreground]],
+    [['  api: [', foreground], [backend.map(quote).join(', '), ink], ['],', foreground]],
+    [['  ai: [', foreground], [ai.map(quote).join(', '), ink], ['],', foreground]],
+    [['  cloud: [', foreground], [quote('AWS'), ink], [', ', foreground], [quote('Docker'), ink], ['],', foreground]],
+    [['  craft: ', foreground], [quote(research), ink], [',', foreground]],
     [['}', foreground], [' as const', accent], [';', foreground]],
   ];
 }
@@ -50,9 +50,9 @@ export function renderTerminalCard(config, { mobile = false, staticAsset = false
   const height = mobile ? 432 : 257;
   const left = mobile ? 17 : 33;
   const codeX = mobile ? 51 : 82;
-  const font = mobile ? 17 : 26;
+  const font = mobile ? 12 : 19;
   const header = mobile ? 44 : 64;
-  const firstLine = mobile ? 74 : 111;
+  const firstLine = mobile ? 76 : 112;
   const lineHeight = mobile ? 23 : 34;
   const lines = codeLines(terminalContent(config));
   const body = lines.map((line, index) => {
