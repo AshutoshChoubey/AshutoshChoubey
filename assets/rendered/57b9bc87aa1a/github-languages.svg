@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 383" width="1200" height="383" role="img" aria-labelledby="title desc">
+<title id="title">Technology focus</title>
+<desc id="desc">Technology focus cycles through AI Engineering (focus), System Design (focus), LangGraph (ai stack), Angular (foundation), Java (foundation), FastAPI (ai apis), PostgreSQL (database). Most emphasis goes to AI Engineering. Slice size shows relative emphasis.</desc>
+<defs><linearGradient id="board" x2="1" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient></defs>
+<style>
+.sans{font-family:system-ui,Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
+.highlight{opacity:0}
+.language-0{animation:language-0 14s ease infinite}
+@keyframes language-0{0%,12.286%{opacity:1}14.286%,100%{opacity:0}}
+.language-1{animation:language-1 14s ease infinite}
+@keyframes language-1{0%,14.286%{opacity:0}16.286%,26.571%{opacity:1}28.571%,100%{opacity:0}}
+.language-2{animation:language-2 14s ease infinite}
+@keyframes language-2{0%,28.571%{opacity:0}30.571%,40.857%{opacity:1}42.857%,100%{opacity:0}}
+.language-3{animation:language-3 14s ease infinite}
+@keyframes language-3{0%,42.857%{opacity:0}44.857%,55.143%{opacity:1}57.143%,100%{opacity:0}}
+.language-4{animation:language-4 14s ease infinite}
+@keyframes language-4{0%,57.143%{opacity:0}59.143%,69.429%{opacity:1}71.429%,100%{opacity:0}}
+.language-5{animation:language-5 14s ease infinite}
+@keyframes language-5{0%,71.429%{opacity:0}73.429%,83.714%{opacity:1}85.714%,100%{opacity:0}}
+.language-6{animation:language-6 14s ease infinite}
+@keyframes language-6{0%,85.714%{opacity:0}87.714%,98%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.highlight{animation:none}}
+</style>
+<rect x="1" y="1" width="1198" height="381" rx="18" fill="url(#board)" stroke="#542039" stroke-width="2"/>
+<text x="44" y="59" class="serif" font-size="41" fill="#F8F0F3" text-anchor="start" font-weight="400">Technology focus</text>
+<text x="44" y="89" class="sans" font-size="18" fill="#E5B5C7" text-anchor="start" font-weight="400">AI orchestration, full-stack engineering, and cloud systems</text>
+<path d="M244.000 105.500 A108.5 108.5 0 0 1 352.286 220.813 L315.359 218.490 A71.5 71.5 0 0 0 244.000 142.500 Z" fill="#E9A6C2" fill-rule="evenodd" stroke="#E9A6C2" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M352.286 220.813 A108.5 108.5 0 0 1 283.942 314.881 L270.321 280.479 A71.5 71.5 0 0 0 315.359 218.490 Z" fill="#9F648F" fill-rule="evenodd" stroke="#9F648F" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M283.942 314.881 A108.5 108.5 0 0 1 191.730 309.079 L209.555 276.656 A71.5 71.5 0 0 0 270.321 280.479 Z" fill="#D25785" fill-rule="evenodd" stroke="#D25785" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M191.730 309.079 A108.5 108.5 0 0 1 137.422 234.331 L173.766 227.398 A71.5 71.5 0 0 0 209.555 276.656 Z" fill="#BD92C1" fill-rule="evenodd" stroke="#BD92C1" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M137.422 234.331 A108.5 108.5 0 0 1 152.390 155.863 L183.631 175.688 A71.5 71.5 0 0 0 173.766 227.398 Z" fill="#E17767" fill-rule="evenodd" stroke="#E17767" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M152.390 155.863 A108.5 108.5 0 0 1 191.730 118.921 L209.555 151.344 A71.5 71.5 0 0 0 183.631 175.688 Z" fill="#8369A5" fill-rule="evenodd" stroke="#8369A5" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M191.730 118.921 A108.5 108.5 0 0 1 244.000 105.500 L244.000 142.500 A71.5 71.5 0 0 0 209.555 151.344 Z" fill="#6E475C" fill-rule="evenodd" stroke="#6E475C" stroke-width=".65" stroke-linejoin="round"/>
+<path class="highlight language-0" d="M244.000 105.500 A108.5 108.5 0 0 1 352.286 220.813 L315.359 218.490 A71.5 71.5 0 0 0 244.000 142.500 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<path class="highlight language-1" d="M352.286 220.813 A108.5 108.5 0 0 1 283.942 314.881 L270.321 280.479 A71.5 71.5 0 0 0 315.359 218.490 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<path class="highlight language-2" d="M283.942 314.881 A108.5 108.5 0 0 1 191.730 309.079 L209.555 276.656 A71.5 71.5 0 0 0 270.321 280.479 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<path class="highlight language-3" d="M191.730 309.079 A108.5 108.5 0 0 1 137.422 234.331 L173.766 227.398 A71.5 71.5 0 0 0 209.555 276.656 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<path class="highlight language-4" d="M137.422 234.331 A108.5 108.5 0 0 1 152.390 155.863 L183.631 175.688 A71.5 71.5 0 0 0 173.766 227.398 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<path class="highlight language-5" d="M152.390 155.863 A108.5 108.5 0 0 1 191.730 118.921 L209.555 151.344 A71.5 71.5 0 0 0 183.631 175.688 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<path class="highlight language-6" d="M191.730 118.921 A108.5 108.5 0 0 1 244.000 105.500 L244.000 142.500 A71.5 71.5 0 0 0 209.555 151.344 Z" fill="#FFC8DE" fill-rule="evenodd" fill-opacity=".52"/>
+<text x="244" y="220" class="serif" font-size="43" fill="#F8F0F3" text-anchor="middle" font-weight="600">7</text>
+<text x="244" y="245" class="sans" font-size="15" fill="#E5B5C7" text-anchor="middle" font-weight="400">focus areas</text>
+<rect x="472" y="123" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-0" x="472" y="123" width="337" height="40" rx="6" fill="#381727" stroke="#E9A6C2"/>
+<circle cx="486" cy="143" r="5" fill="#E9A6C2"/>
+<text x="498" y="148" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">AI Engineering</text>
+<text x="796" y="148" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">Focus</text>
+<rect x="472" y="175" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-1" x="472" y="175" width="337" height="40" rx="6" fill="#381727" stroke="#9F648F"/>
+<circle cx="486" cy="195" r="5" fill="#9F648F"/>
+<text x="498" y="200" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">System Design</text>
+<text x="796" y="200" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">Focus</text>
+<rect x="472" y="227" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-2" x="472" y="227" width="337" height="40" rx="6" fill="#381727" stroke="#D25785"/>
+<circle cx="486" cy="247" r="5" fill="#D25785"/>
+<text x="498" y="252" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">LangGraph</text>
+<text x="796" y="252" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">AI Stack</text>
+<rect x="472" y="279" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-3" x="472" y="279" width="337" height="40" rx="6" fill="#381727" stroke="#BD92C1"/>
+<circle cx="486" cy="299" r="5" fill="#BD92C1"/>
+<text x="498" y="304" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">Angular</text>
+<text x="796" y="304" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">Foundation</text>
+<rect x="821" y="123" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-4" x="821" y="123" width="337" height="40" rx="6" fill="#381727" stroke="#E17767"/>
+<circle cx="835" cy="143" r="5" fill="#E17767"/>
+<text x="847" y="148" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">Java</text>
+<text x="1145" y="148" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">Foundation</text>
+<rect x="821" y="175" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-5" x="821" y="175" width="337" height="40" rx="6" fill="#381727" stroke="#8369A5"/>
+<circle cx="835" cy="195" r="5" fill="#8369A5"/>
+<text x="847" y="200" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">FastAPI</text>
+<text x="1145" y="200" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">AI APIs</text>
+<rect x="821" y="227" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
+<rect class="highlight language-6" x="821" y="227" width="337" height="40" rx="6" fill="#381727" stroke="#6E475C"/>
+<circle cx="835" cy="247" r="5" fill="#6E475C"/>
+<text x="847" y="252" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">PostgreSQL</text>
+<text x="1145" y="252" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">Database</text>
+<text x="44" y="355" class="sans" font-size="15" fill="#E5B5C7" text-anchor="start" font-weight="400">Slice size reflects relative emphasis</text>
+</svg>

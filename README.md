@@ -24,7 +24,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./themes/main/assets/console-pair-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./themes/main/assets/console-pair-static.svg">
   <source media="(max-width: 900px)" srcset="./themes/main/assets/console-pair-mobile.svg">
-  <img src="./themes/main/assets/console-pair.svg" width="100%" alt="Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, gRPC, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools. ASCII character portrait of Ashutosh Kumar Choubey seated, drawn with asterisks, hash signs, and other coding symbols.">
+  <img src="./themes/main/assets/console-pair.svg" width="100%" alt="Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools. ASCII character portrait of Ashutosh Kumar Choubey seated, drawn with asterisks, hash signs, and other coding symbols.">
 </picture>
 </p>
 
@@ -38,7 +38,7 @@
 
 <img src="./themes/main/assets/technology-core.svg" width="100%" alt="Technology diagram covering LangGraph, LangChain, Angular, TypeScript, Java, FastAPI, PostgreSQL, and AWS.">
 
-9+ years of full-stack engineering foundation across Angular, TypeScript, Java, gRPC, PostgreSQL, FastAPI, Python, Node.js, and AWS — enabling scalable, production-grade AI systems.
+9+ years of full-stack engineering foundation across Angular, TypeScript, Java, PostgreSQL, FastAPI, Python, Node.js, and AWS — enabling scalable, production-grade AI systems.
 
 <h2><img src="./themes/main/assets/title-part04.svg" width="100%" alt="04 · AI Orchestration &amp; Harness Engineering"></h2>
 
@@ -79,10 +79,10 @@ Transitioning deeply into dedicated AI Engineering & System Design: multi-agent 
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/e95a7098e725/github-languages-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/dc6bc937f312/github-languages.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/d75bb21f08c7/github-languages-mobile.svg">
-  <img src="./assets/rendered/f8fbc7b24a53/github-languages.svg" width="100%" alt="Technology focus cycles through AI Engineering (focus), System Design (focus), LangGraph (ai stack), Angular (foundation), Java &amp; gRPC (foundation), FastAPI (ai apis), PostgreSQL (database). Most emphasis goes to AI Engineering. Slice size shows relative emphasis.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/8dc683d22a8b/github-languages-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/bb179ddf7809/github-languages.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/fb5b2a7d719b/github-languages-mobile.svg">
+  <img src="./assets/rendered/57b9bc87aa1a/github-languages.svg" width="100%" alt="Technology focus cycles through AI Engineering (focus), System Design (focus), LangGraph (ai stack), Angular (foundation), Java (foundation), FastAPI (ai apis), PostgreSQL (database). Most emphasis goes to AI Engineering. Slice size shows relative emphasis.">
 </picture>
 </p>
 
@@ -127,9 +127,9 @@ Transitioning deeply into dedicated AI Engineering & System Design: multi-agent 
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/7c9dcb628ab9/hero-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/fddc605ed137/hero-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/a23ce31d6b4e/hero.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/7074da11efda/hero-mobile.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/8549479a1798/hero-mobile.svg">
   <img src="./assets/rendered/f629082cdb3e/hero.svg" width="100%" alt="Ashutosh Kumar Choubey — AI Engineering &amp; System Design. AI Orchestration · Agentic Systems · Frontend Foundation. Building agentic AI orchestration tools and full-stack enterprise systems.">
 </picture>
 </p>
@@ -139,19 +139,19 @@ AI Orchestration · Agentic Systems · Frontend Foundation
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/9259ef275f68/expertise-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/ce4be84c307e/expertise.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/cd49ac73dcfa/expertise-mobile.svg">
-  <img src="./assets/rendered/cd8f9af04953/expertise.svg" width="100%" alt="Engineering expertise: AI orchestration, full-stack software engineering, AI system design, and frontend architecture. AI Engineering: LangGraph · LangChain · agents. AI System Design: Orchestration · harnesses · evals. Prompt &amp; Tool Design: MCP · AI tool creation · RAG. Engineering Foundation: Angular · Java · gRPC · AWS. LangGraph, LangChain, FastAPI, PostgreSQL, AWS, MCP, harness engineering and AI tool creation.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/6615b09d8153/expertise-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/5e33f20da592/expertise.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/b79a0de934ee/expertise-mobile.svg">
+  <img src="./assets/rendered/95457be9f425/expertise.svg" width="100%" alt="Engineering expertise: AI orchestration, full-stack software engineering, AI system design, and frontend architecture. AI Engineering: LangGraph · LangChain · agents. AI System Design: Orchestration · harnesses · evals. Prompt &amp; Tool Design: MCP · AI tool creation · RAG. Engineering Foundation: Angular · Java · AWS. LangGraph, LangChain, FastAPI, PostgreSQL, AWS, MCP, harness engineering and AI tool creation.">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/9e23f3d9ad2e/technology-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/fc8449bba5b5/technology.svg">
-  <source media="(max-width: 900px)" srcset="./assets/rendered/6fe72ef0dee6/technology-mobile.svg">
-  <img src="./assets/rendered/0cb54e236921/technology.svg" width="100%" alt="Core technologies: LangGraph, Angular, TypeScript, Java, gRPC. FastAPI · Python · Node.js · PostgreSQL · RxJS · NgRx. Supporting: LangChain / MCP, Prompt Engineering, AWS &amp; Databases. Harness Engineering · AI Tool Creation · Docker / CI/CD · Automated Testing.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/rendered/static/d009030e735f/technology-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rendered/static/5dd1f4a8b85e/technology.svg">
+  <source media="(max-width: 900px)" srcset="./assets/rendered/909012f51347/technology-mobile.svg">
+  <img src="./assets/rendered/e1c437908bf7/technology.svg" width="100%" alt="Core technologies: LangGraph, Angular, TypeScript, Java, PostgreSQL. FastAPI · Python · Node.js · PostgreSQL · RxJS · NgRx. Supporting: LangChain / MCP, Prompt Engineering, AWS &amp; Databases. Harness Engineering · AI Tool Creation · Docker / CI/CD · Automated Testing.">
 </picture>
 </p>
 

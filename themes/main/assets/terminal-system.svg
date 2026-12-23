@@ -131,7 +131,7 @@
 
       <!-- 03 platform.txt -->
       <g clip-path="url(#t-c4)"><text x="72" y="228" fill="#C77B9B">$</text><text x="94" y="228" fill="#F8F0F3">cat foundation.txt</text></g>
-      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · gRPC · PostgreSQL · FastAPI · AWS</text></g>
+      <g clip-path="url(#t-c5)"><text x="72" y="253" fill="#701A3D">→</text><text x="94" y="253" fill="#B6A3AC">Angular · Java · PostgreSQL · FastAPI · AWS</text></g>
 
       <!-- 04 shipped -->
       <g clip-path="url(#t-c6)"><text x="72" y="278" fill="#C77B9B">$</text><text x="94" y="278" fill="#F8F0F3">ls ./labs</text></g>
@@ -154,7 +154,7 @@
         <rect width="330" height="96" rx="12" fill="#190B12" stroke="#C77B9B" stroke-opacity=".28"/>
         <line x1="16" y1="18" x2="16" y2="78" stroke="#C77B9B" stroke-width="3" stroke-linecap="round"/>
         <text class="sans" x="32" y="38" font-size="13" font-weight="600" letter-spacing="0.5" fill="#E5B5C7">Engineering Foundation</text>
-        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · gRPC · PG</text>
+        <text class="serif" x="32" y="60" font-size="16" font-weight="300" fill="#F8F0F3">Angular · Java · PostgreSQL</text>
         <text class="sans" x="32" y="80" font-size="12" fill="#B6A3AC">FastAPI, Python, Node.js &amp; AWS</text>
       </g>
 

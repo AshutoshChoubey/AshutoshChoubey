@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 383" width="1200" height="383" role="img" aria-labelledby="title desc">
 <title id="title">Technology focus</title>
-<desc id="desc">Technology focus cycles through AI Engineering (focus), System Design (focus), LangGraph (ai stack), Angular (foundation), Java &amp; gRPC (foundation), FastAPI (ai apis), PostgreSQL (database). Most emphasis goes to AI Engineering. Slice size shows relative emphasis.</desc>
+<desc id="desc">Technology focus cycles through AI Engineering (focus), System Design (focus), LangGraph (ai stack), Angular (foundation), Java (foundation), FastAPI (ai apis), PostgreSQL (database). Most emphasis goes to AI Engineering. Slice size shows relative emphasis.</desc>
 <defs><linearGradient id="board" x2="1" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient></defs>
 <style>
 .sans{font-family:system-ui,Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
@@ -40,7 +40,7 @@
 <rect x="821" y="123" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
 
 <circle cx="835" cy="143" r="5" fill="#E17767"/>
-<text x="847" y="148" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">Java &amp; gRPC</text>
+<text x="847" y="148" class="sans" font-size="16" fill="#F8F0F3" text-anchor="start" font-weight="400">Java</text>
 <text x="1145" y="148" class="sans" font-size="16" fill="#E5B5C7" text-anchor="end" font-weight="600">Foundation</text>
 <rect x="821" y="175" width="337" height="40" rx="6" fill="#150910" stroke="#542039"/>
 

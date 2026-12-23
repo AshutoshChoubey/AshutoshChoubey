@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 432" width="400" height="257" role="img" aria-labelledby="title desc">
   <title id="title">engineering.ts</title>
-  <desc id="desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, gRPC, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools.</desc>
+  <desc id="desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools.</desc>
   <defs><linearGradient id="surface" x2=".75" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient></defs>
   <style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .source-1 { animation: type-line .32s steps(21) 0.10s both; }
     .source-2 { animation: type-line .32s steps(45) 0.35s both; }
     .source-3 { animation: type-line .32s steps(40) 0.60s both; }
-    .source-4 { animation: type-line .32s steps(50) 0.85s both; }
+    .source-4 { animation: type-line .32s steps(42) 0.85s both; }
     .source-5 { animation: type-line .32s steps(48) 1.10s both; }
     .source-6 { animation: type-line .32s steps(46) 1.35s both; }
     .source-7 { animation: type-line .32s steps(11) 1.60s both; }
@@ -24,7 +24,7 @@
   <text x="33" y="180" fill="#C77B9B" font-size="16">03</text>
   <text x="82" y="180" class="code-line source-3" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  ai: [</tspan><tspan fill="#E5B5C7">'LangGraph', 'LangChain', 'MCP'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="33" y="214" fill="#C77B9B" font-size="16">04</text>
-  <text x="82" y="214" class="code-line source-4" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  base: [</tspan><tspan fill="#E5B5C7">'Angular', 'Java', 'gRPC', 'PostgreSQL'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="82" y="214" class="code-line source-4" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  base: [</tspan><tspan fill="#E5B5C7">'Angular', 'Java', 'PostgreSQL'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="33" y="248" fill="#C77B9B" font-size="16">05</text>
   <text x="82" y="248" class="code-line source-5" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  apis: [</tspan><tspan fill="#E5B5C7">'FastAPI', 'Python', 'Node.js', 'AWS'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="33" y="282" fill="#C77B9B" font-size="16">06</text>

@@ -24,7 +24,7 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
     b+=trace(`M0 ${deck}H${w}`)+stream(`M0 ${deck}H${w}`);
     if(m) {
       b+=t(x,302,'AI Orchestration · Agentic Systems',16,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
-      b+=t(x,351,'LangGraph · FastAPI · Java · gRPC',16,'#73DEFF','class="ai-glow" text-anchor="middle"');
+      b+=t(x,351,'LangGraph · FastAPI · Java · AWS',16,'#73DEFF','class="ai-glow" text-anchor="middle"');
     } else {
       b+=t(x,365,c.identity.specializations,21,'#FFFFFF','class="architecture-drift" font-weight="600" text-anchor="middle"');
     }
@@ -81,7 +81,7 @@ export function advancedCompositions(c,{text:t,label:l,line,rect:r,dot,trace,sec
         b+=`<g transform="translate(${x+247} 422)"><circle class="beacon" r="10" fill="none" stroke="#73DEFF"/><circle r="3" fill="#73DEFF"/></g>`;
         if(i<2)b+=trace(`M${x+272} 436H${x+302}`)+stream(`M${x+272} 436H${x+302}`);
       });
-      b+=t(42,505,'LangGraph · LangChain · Prompt Engineering · gRPC · FastAPI · AWS',17,'#C5D3E4');
+      b+=t(42,505,'LangGraph · LangChain · Prompt Engineering · Java · FastAPI · AWS',17,'#C5D3E4');
     }
     return{w,h,b};
   }

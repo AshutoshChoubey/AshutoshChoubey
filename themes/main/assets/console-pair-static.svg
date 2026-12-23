@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="378" viewBox="0 0 1200 378" role="img" aria-labelledby="title desc">
   <title id="title">engineering.ts and portrait.sh</title>
-  <desc id="desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, gRPC, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools. ASCII character portrait of Ashutosh Kumar Choubey seated, drawn with asterisks, hash signs, and other coding symbols.</desc>
+  <desc id="desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools. ASCII character portrait of Ashutosh Kumar Choubey seated, drawn with asterisks, hash signs, and other coding symbols.</desc>
 <svg x="0" y="0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 432" width="588" height="378" aria-hidden="true">
   <title id="terminal-card-title">engineering.ts</title>
-  <desc id="terminal-card-desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, gRPC, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools.</desc>
+  <desc id="terminal-card-desc">Ashutosh's engineering.ts. Focus areas: AI engineering and System design. AI stack: LangGraph, LangChain, MCP. Foundation: Angular, Java, PostgreSQL. APIs &amp; cloud: FastAPI, Python, Node.js, AWS. Craft: LangGraph · harness eng · AI tools.</desc>
   <defs><linearGradient id="terminal-card-surface" x2=".75" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient></defs>
   <style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
   <rect x=".5" y=".5" width="671" height="431" rx="18" fill="url(#terminal-card-surface)" stroke="#54253A"/>
@@ -18,7 +18,7 @@
   <text x="33" y="180" fill="#C77B9B" font-size="16">03</text>
   <text x="82" y="180" class="code-line source-3" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  ai: [</tspan><tspan fill="#E5B5C7">'LangGraph', 'LangChain', 'MCP'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="33" y="214" fill="#C77B9B" font-size="16">04</text>
-  <text x="82" y="214" class="code-line source-4" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  base: [</tspan><tspan fill="#E5B5C7">'Angular', 'Java', 'gRPC', 'PostgreSQL'</tspan><tspan fill="#F8F0F3">],</tspan></text>
+  <text x="82" y="214" class="code-line source-4" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  base: [</tspan><tspan fill="#E5B5C7">'Angular', 'Java', 'PostgreSQL'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="33" y="248" fill="#C77B9B" font-size="16">05</text>
   <text x="82" y="248" class="code-line source-5" xml:space="preserve" font-size="19"><tspan fill="#F8F0F3">  apis: [</tspan><tspan fill="#E5B5C7">'FastAPI', 'Python', 'Node.js', 'AWS'</tspan><tspan fill="#F8F0F3">],</tspan></text>
   <text x="33" y="282" fill="#C77B9B" font-size="16">06</text>

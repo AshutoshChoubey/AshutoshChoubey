@@ -146,10 +146,10 @@
         <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">TypeScript, RxJS &amp; NgRx systems</text>
       </g>
 
-      <!-- Card 3: Java, gRPC & FastAPI -->
+      <!-- Card 3: Java & FastAPI -->
       <g transform="translate(604 112)">
         <rect width="258" height="130" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
-        <text class="serif" x="22" y="48" font-size="23" font-weight="300" fill="#F8F0F3">Java · gRPC · APIs</text>
+        <text class="serif" x="22" y="48" font-size="24" font-weight="300" fill="#F8F0F3">Java &amp; FastAPI</text>
         <text class="sans" x="22" y="76" font-size="13" font-weight="600" fill="#E5B5C7">FastAPI · Python · Node.js</text>
         <text class="sans" x="22" y="98" font-size="12" fill="#B6A3AC">Backend foundation &amp; AI APIs</text>
       </g>

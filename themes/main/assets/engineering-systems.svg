@@ -210,7 +210,7 @@
         <text class="sans" x="34" y="52" font-size="12.5" fill="#B6A3AC">LangGraph · LangChain · MCP contracts</text>
       </g>
 
-      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">LangGraph · LangChain · Prompt Engineering · gRPC · FastAPI · Java · Angular · PostgreSQL · AWS</text>
+      <text class="mono" x="56" y="514" font-size="12" fill="#E5B5C7">LangGraph · LangChain · Prompt Engineering · FastAPI · Java · Angular · PostgreSQL · AWS</text>
     </g>
 
     <!-- Base Perimeter Border & Surrounding Corner Trace -->

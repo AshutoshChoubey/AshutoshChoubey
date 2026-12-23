@@ -9,7 +9,7 @@ function terminalContent(config) {
   return {
     focus: config.engineeringTerminal.focus,
     ai: ['LangGraph', 'LangChain', 'MCP'],
-    foundation: ['Angular', 'Java', 'gRPC', 'PostgreSQL'],
+    foundation: ['Angular', 'Java', 'PostgreSQL'],
     apis: ['FastAPI', 'Python', 'Node.js', 'AWS'],
     research: config.engineeringTerminal.research,
   };

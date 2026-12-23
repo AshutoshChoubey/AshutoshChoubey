@@ -7,7 +7,7 @@
     "specializations": "AI Orchestration · Agentic Systems · Frontend Foundation"
   },
   "classifications": {
-    "established": "9+ years of full-stack engineering foundation across Angular, TypeScript, Java, gRPC, PostgreSQL, FastAPI, Python, Node.js, and AWS — enabling scalable, production-grade AI systems.",
+    "established": "9+ years of full-stack engineering foundation across Angular, TypeScript, Java, PostgreSQL, FastAPI, Python, Node.js, and AWS — enabling scalable, production-grade AI systems.",
     "building": "Kundli Studio (kundli.worldgyan.com, private repo) — a live LangGraph and AI orchestration platform alongside multi-agent workflows, harness engineering tools, and AI tool creation.",
     "exploring": "Transitioning deeply into dedicated AI Engineering & System Design: multi-agent orchestration, harness engineering, prompt engineering, MCP integrations, evaluation pipelines, and reliable human-in-the-loop workflows."
   },
@@ -26,7 +26,7 @@
     },
     {
       "title": "Engineering Foundation",
-      "detail": "Angular · Java · gRPC · AWS"
+      "detail": "Angular · Java · AWS"
     }
   ],
   "technology": {
@@ -35,7 +35,7 @@
       "Angular",
       "TypeScript",
       "Java",
-      "gRPC"
+      "PostgreSQL"
     ],
     "web": "FastAPI · Python · Node.js · PostgreSQL · RxJS · NgRx",
     "supporting": [
@@ -50,7 +50,7 @@
     { "name": "System Design", "weight": 18, "role": "Focus" },
     { "name": "LangGraph", "weight": 14, "role": "AI Stack" },
     { "name": "Angular", "weight": 14, "role": "Foundation" },
-    { "name": "Java & gRPC", "weight": 12, "role": "Foundation" },
+    { "name": "Java", "weight": 12, "role": "Foundation" },
     { "name": "FastAPI", "weight": 8, "role": "AI APIs" },
     { "name": "PostgreSQL", "weight": 8, "role": "Database" }
   ],

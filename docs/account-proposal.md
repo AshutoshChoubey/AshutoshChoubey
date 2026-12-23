@@ -8,7 +8,7 @@ Prepared 16 October 2026. These are concrete recommendations. **No account field
 | --- | --- | --- |
 | Username | `AshutoshChoubey` | Preserve `AshutoshChoubey`. |
 | Display name | Ashutosh Kumar Chaubey | **Ashutosh Kumar Choubey**. |
-| Bio | Senior UI Engineer @ Google (via Hitachi Digital), followed by tenure, skills and architecture wording. | **AI Engineering & System Design \| LangGraph · AI Orchestration · Foundation: Angular, Java, gRPC, FastAPI, PostgreSQL, AWS \| Founder, WorldGyan** |
+| Bio | Senior UI Engineer @ Google (via Hitachi Digital), followed by tenure, skills and architecture wording. | **AI Engineering & System Design \| LangGraph · AI Orchestration · Foundation: Angular, Java, FastAPI, PostgreSQL, AWS \| Founder, WorldGyan** |
 | Website | `WorldGyan.com` | **https://me.worldgyan.com/** |
 | Company | Hitachi Digital | Preserve Hitachi Digital. |
 | Location | India | Preserve India. |
