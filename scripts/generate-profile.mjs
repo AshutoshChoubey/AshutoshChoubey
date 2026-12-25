@@ -290,6 +290,8 @@ ${mainPanel('research-systems',c.resources.map(resource=>`${resource.title} — 
 
 ${researchLinks}
 
+Also authoring Vedic astrology &amp; Jyotish research at [**Tantra Gyan**](https://t.worldgyan.com/) ([Astrologer Profile](https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/) · [@TantraGyan108](https://www.youtube.com/@TantraGyan108)), alongside technology &amp; AI videos on [@worldgyan](https://www.youtube.com/@worldgyan) and finance education on [@BuyGyan](https://www.youtube.com/@BuyGyan).
+
 ${section('08','08 · Connect')}
 
 ${contactBadges({includeEmail:true})}

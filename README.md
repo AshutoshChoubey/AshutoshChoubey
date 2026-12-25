@@ -107,6 +107,8 @@ Actively working in AI Engineering & System Design: multi-agent orchestration, h
 - **Frontend System Design** · [Read research paper](https://worldgyan.com/technology/frontend-system-design/)
 - **Angular Testing Tutorials** · [Watch video series](https://www.youtube.com/playlist?list=PLqQyE6QNucSfUIpucL_nx7vDuwAa1A_VH)
 
+Also authoring Vedic astrology &amp; Jyotish research at [**Tantra Gyan**](https://t.worldgyan.com/) ([Astrologer Profile](https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/) · [@TantraGyan108](https://www.youtube.com/@TantraGyan108)), alongside technology &amp; AI videos on [@worldgyan](https://www.youtube.com/@worldgyan) and finance education on [@BuyGyan](https://www.youtube.com/@BuyGyan).
+
 <h2><img src="./themes/main/assets/title-part08.svg" width="100%" alt="08 · Connect"></h2>
 
 <p align="center">

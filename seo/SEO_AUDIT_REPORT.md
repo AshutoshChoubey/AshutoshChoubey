@@ -58,3 +58,8 @@
 ```bash
 npm run validate && python3 seo/run.py --report seo/reports/audit.json && python3 -m unittest discover -s seo -p 'test_*.py' -v && python3 seo/privacy_checks.py
 ```
+
+## Pass 2 — Cross-Ecosystem Entity Linking (2026-12-26)
+
+- Added ecosystem cross-links inside generated `README.md` (`scripts/generate-profile.mjs`) connecting **Tantra Gyan** (`https://t.worldgyan.com/`), **Astrologer Profile** (`https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/`), **`@TantraGyan108`**, **`@worldgyan`**, and **`@BuyGyan`**, alongside existing **Kundli Studio**, **WorldGyan**, **me.worldgyan.com**, and public GitHub projects.
+- Regenerated & verified: `npm run validate` PASS (`115` files, `82` SVGs), `seo/run.py` **`9 PASS / 0 FAIL / 2 N/A`**, `unittest` 2/2 PASS, `privacy_checks` 0 risky.
