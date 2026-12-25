@@ -1,11 +1,11 @@
 <!-- Generated from profile.config.json. Edit the source, then run npm run generate. -->
-<p>
+<h1>
 <picture>
   <source media="(max-width: 600px)" srcset="./themes/main/assets/hero-architect-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./themes/main/assets/hero-architect-static.svg">
   <img src="./themes/main/assets/hero-architect-podcast.svg" width="100%" alt="Ashutosh Kumar Choubey · AI Engineering &amp; System Design. Seated in a podcast studio.">
 </picture>
-</p>
+</h1>
 
 <p align="center">
   <a href="https://me.worldgyan.com/"><img src="./themes/main/badges/portfolio.svg" alt="Portfolio website"></a>

@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/AgriciDaniel/claude-seo.git",
+  "tag": "v3.0.1",
+  "commit": "63e1a5905c709e2149f0143d6c29b67892baa140",
+  "license": "MIT",
+  "filtered_scripts": [
+    "metadata_template.py",
+    "schema_generate.py",
+    "content_quality.py"
+  ]
+}
